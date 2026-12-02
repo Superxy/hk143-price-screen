@@ -1,2 +1,2 @@
 ﻿rank,bucket,code,name,target_session,signal_type,close,entry_reference,structure_invalidation,loss_pct_to_stop,risk_within_8pct,historical_resistance,reward_pct_to_resistance,reward_risk_to_resistance,hypothetical_2r_target,hypothetical_3r_target,risk_status,reference_low,reference_low_date,notes
-12,2025与2026双重低位,03323,中国建材,2026-11-30,二次回踩,2.6,2.63025,2.41287,8.26,False,2.595,,,3.065,3.28238,over_8pct,2.425,2026-11-23,参考触发价到结构失效价的价格风险超过8%；不符合风险上限；参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用；若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交
+33,2025与2026双重低位,06862,海底捞,2026-12-01,二次回踩,9.8,9.92982,9.36792,5.66,True,10.05,1.21,0.21,11.05361,11.6155,rr_below_threshold,9.415,2026-11-23,已满足8%价格风险上限，但至历史反弹高点空间不足2R；参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用；若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交
