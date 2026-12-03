@@ -1,18 +1,18 @@
 {
   "meta": {
-    "target_session": "2026-12-02",
-    "generated_at_hkt": "2026-12-03 10:33:10 +0800",
+    "target_session": "2026-12-03",
+    "generated_at_hkt": "2026-12-03 21:19:44 +0800",
     "source_fresh_count": 143,
     "source_total": 143,
-    "source_candidate_count": 51,
-    "signal_candidates": 4,
-    "evaluated_count": 4,
+    "source_candidate_count": 57,
+    "signal_candidates": 0,
+    "evaluated_count": 0,
     "invalid_count": 0,
     "status_counts": {
       "scenario_pass": 0,
-      "rr_below_threshold": 3,
+      "rr_below_threshold": 0,
       "no_upside_resistance": 0,
-      "over_8pct": 1,
+      "over_8pct": 0,
       "data_not_verified": 0
     },
     "max_risk": 0.08,
@@ -22,130 +22,5 @@
     "rule_version": "conditional_risk_2b_retest_v1",
     "notice": "No future prices, no order, no guaranteed loss cap; fees/slippage not included"
   },
-  "assessments": [
-    {
-      "rank": 5,
-      "bucket": "2025与2026双重低位",
-      "code": "09868",
-      "name": "小鹏汽车",
-      "target_session": "2026-12-02",
-      "signal_type": "2B假跌破",
-      "close": 32.9,
-      "entry_reference": 34.94976,
-      "structure_invalidation": 32.1186,
-      "loss_pct_to_stop": 8.1,
-      "risk_within_8pct": false,
-      "historical_resistance": 36.94,
-      "historical_resistance_date_window": [
-        "2026-11-24",
-        "2026-12-01"
-      ],
-      "reward_pct_to_resistance": 5.69,
-      "reward_risk_to_resistance": 0.7,
-      "hypothetical_2r_target": 40.61208,
-      "hypothetical_3r_target": 43.44324,
-      "risk_status": "over_8pct",
-      "reference_low": 32.66,
-      "reference_low_date": "2026-11-23",
-      "notes": [
-        "参考触发价到结构失效价的价格风险超过8%；不符合风险上限",
-        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
-        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
-      ],
-      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
-    },
-    {
-      "rank": 11,
-      "bucket": "2025与2026双重低位",
-      "code": "00881",
-      "name": "中升控股",
-      "target_session": "2026-12-02",
-      "signal_type": "2B假跌破",
-      "close": 1.565,
-      "entry_reference": 1.66332,
-      "structure_invalidation": 1.53727,
-      "loss_pct_to_stop": 7.58,
-      "risk_within_8pct": true,
-      "historical_resistance": 1.77,
-      "historical_resistance_date_window": [
-        "2026-11-26",
-        "2026-12-01"
-      ],
-      "reward_pct_to_resistance": 6.41,
-      "reward_risk_to_resistance": 0.85,
-      "hypothetical_2r_target": 1.91541,
-      "hypothetical_3r_target": 2.04146,
-      "risk_status": "rr_below_threshold",
-      "reference_low": 1.56,
-      "reference_low_date": "2026-11-25",
-      "notes": [
-        "已满足8%价格风险上限，但至历史反弹高点空间不足2R",
-        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
-        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
-      ],
-      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
-    },
-    {
-      "rank": 14,
-      "bucket": "2025与2026双重低位",
-      "code": "01928",
-      "name": "金沙中国",
-      "target_session": "2026-12-02",
-      "signal_type": "2B假跌破",
-      "close": 10.18,
-      "entry_reference": 10.49094,
-      "structure_invalidation": 9.97985,
-      "loss_pct_to_stop": 4.87,
-      "risk_within_8pct": true,
-      "historical_resistance": 10.73,
-      "historical_resistance_date_window": [
-        "2026-11-24",
-        "2026-12-01"
-      ],
-      "reward_pct_to_resistance": 2.28,
-      "reward_risk_to_resistance": 0.47,
-      "hypothetical_2r_target": 11.51312,
-      "hypothetical_3r_target": 12.02421,
-      "risk_status": "rr_below_threshold",
-      "reference_low": 10.05,
-      "reference_low_date": "2026-11-23",
-      "notes": [
-        "已满足8%价格风险上限，但至历史反弹高点空间不足2R",
-        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
-        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
-      ],
-      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
-    },
-    {
-      "rank": 36,
-      "bucket": "仅2026年低位",
-      "code": "02400",
-      "name": "心动公司",
-      "target_session": "2026-12-02",
-      "signal_type": "2B假跌破",
-      "close": 36.94,
-      "entry_reference": 38.4768,
-      "structure_invalidation": 36.2379,
-      "loss_pct_to_stop": 5.82,
-      "risk_within_8pct": true,
-      "historical_resistance": 39.76,
-      "historical_resistance_date_window": [
-        "2026-11-24",
-        "2026-12-01"
-      ],
-      "reward_pct_to_resistance": 3.33,
-      "reward_risk_to_resistance": 0.57,
-      "hypothetical_2r_target": 42.9546,
-      "hypothetical_3r_target": 45.1935,
-      "risk_status": "rr_below_threshold",
-      "reference_low": 36.58,
-      "reference_low_date": "2026-11-23",
-      "notes": [
-        "已满足8%价格风险上限，但至历史反弹高点空间不足2R",
-        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
-        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
-      ],
-      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
-    }
-  ]
+  "assessments": []
 }
