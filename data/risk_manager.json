@@ -1,15 +1,15 @@
 {
   "meta": {
-    "target_session": "2026-12-03",
-    "generated_at_hkt": "2026-12-04 16:47:43 +0800",
+    "target_session": "2026-12-04",
+    "generated_at_hkt": "2026-12-04 19:33:26 +0800",
     "source_fresh_count": 143,
     "source_total": 143,
-    "source_candidate_count": 57,
-    "signal_candidates": 0,
-    "evaluated_count": 0,
+    "source_candidate_count": 65,
+    "signal_candidates": 1,
+    "evaluated_count": 1,
     "invalid_count": 0,
     "status_counts": {
-      "scenario_pass": 0,
+      "scenario_pass": 1,
       "rr_below_threshold": 0,
       "no_upside_resistance": 0,
       "over_8pct": 0,
@@ -22,5 +22,37 @@
     "rule_version": "conditional_risk_2b_retest_v1",
     "notice": "No future prices, no order, no guaranteed loss cap; fees/slippage not included"
   },
-  "assessments": []
+  "assessments": [
+    {
+      "rank": 7,
+      "bucket": "2025与2026双重低位",
+      "code": "01999",
+      "name": "敏华控股",
+      "target_session": "2026-12-04",
+      "signal_type": "2B假跌破",
+      "close": 1.96,
+      "entry_reference": 2.01402,
+      "structure_invalidation": 1.94025,
+      "loss_pct_to_stop": 3.66,
+      "risk_within_8pct": true,
+      "historical_resistance": 2.25,
+      "historical_resistance_date_window": [
+        "2026-11-24",
+        "2026-12-03"
+      ],
+      "reward_pct_to_resistance": 11.72,
+      "reward_risk_to_resistance": 3.2,
+      "hypothetical_2r_target": 2.16156,
+      "hypothetical_3r_target": 2.23533,
+      "risk_status": "scenario_pass",
+      "reference_low": 1.955,
+      "reference_low_date": "2026-11-23",
+      "notes": [
+        "已满足8%价格风险上限，历史阻力空间≥2R；仅供研究",
+        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
+        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
+      ],
+      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
+    }
+  ]
 }
