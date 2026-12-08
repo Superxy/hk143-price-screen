@@ -1,18 +1,18 @@
 {
   "meta": {
-    "target_session": "2026-12-07",
-    "generated_at_hkt": "2026-12-08 16:12:41 +0800",
-    "source_report_generated_at_hkt": "2026-12-08 16:12:08 +0800",
+    "target_session": "2026-12-08",
+    "generated_at_hkt": "2026-12-09 06:21:37 +0800",
+    "source_report_generated_at_hkt": "2026-12-09 06:21:12 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
-    "candidate_count": 61,
-    "analyzed_count": 61,
+    "candidate_count": 53,
+    "analyzed_count": 53,
     "insufficient_count": 0,
     "signal_counts": {
-      "two_b": 2,
-      "retest": 3,
-      "breakdown": 2,
-      "strength": 1
+      "two_b": 1,
+      "retest": 4,
+      "breakdown": 0,
+      "strength": 4
     },
     "rule_version": "entry_structures_v1_20session_price_only",
     "warning": "Signals are observations, not validated probabilities or order instructions"
@@ -27,34 +27,32 @@
     {
       "rank": 1,
       "bucket": "2025与2026双重低位",
-      "code": "02498",
-      "name": "速腾聚创",
-      "target_session": "2026-12-07",
-      "close": 12.46,
+      "code": "09866",
+      "name": "蔚来",
+      "target_session": "2026-12-08",
+      "close": 18.61,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
         "retest": false,
-        "breakdown": true,
+        "breakdown": false,
         "strength": false
       },
-      "signal_labels": [
-        "创新低且收盘未收回（破底）"
-      ],
+      "signal_labels": [],
       "notes": [
-        "创此前20交易日新低且收盘未收复；不是已确认支撑"
+        "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 12.56,
-      "reference_low_date": "2026-12-04",
+      "reference_low": 18.55,
+      "reference_low_date": "2026-12-07",
       "low_age_sessions": 1,
-      "today_low_vs_reference_pct": -1.59,
-      "today_close_vs_reference_pct": -0.8,
-      "prior_3_high": 14.0,
+      "today_low_vs_reference_pct": -1.56,
+      "today_close_vs_reference_pct": 0.32,
+      "prior_3_high": 20.36,
       "target_ohlc": {
-        "open": 12.6,
-        "high": 12.68,
-        "low": 12.36,
-        "close": 12.46
+        "open": 18.85,
+        "high": 18.85,
+        "low": 18.26,
+        "close": 18.61
       },
       "previous_year_low": true,
       "current_year_low": true
@@ -62,80 +60,10 @@
     {
       "rank": 2,
       "bucket": "2025与2026双重低位",
-      "code": "09866",
-      "name": "蔚来",
-      "target_session": "2026-12-07",
-      "close": 19.11,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": true,
-        "strength": false
-      },
-      "signal_labels": [
-        "创新低且收盘未收回（破底）"
-      ],
-      "notes": [
-        "创此前20交易日新低且收盘未收复；不是已确认支撑"
-      ],
-      "reference_low": 19.51,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": -4.92,
-      "today_close_vs_reference_pct": -2.05,
-      "prior_3_high": 21.14,
-      "target_ohlc": {
-        "open": 19.85,
-        "high": 19.85,
-        "low": 18.55,
-        "close": 19.11
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 3,
-      "bucket": "2025与2026双重低位",
-      "code": "00020",
-      "name": "商汤",
-      "target_session": "2026-12-07",
-      "close": 0.98,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": true,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [
-        "2B假跌破收回"
-      ],
-      "notes": [
-        "盘中跌破前20日低价不超过3%，收盘重新站上该价；仍需后续确认"
-      ],
-      "reference_low": 0.955,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": -0.52,
-      "today_close_vs_reference_pct": 2.62,
-      "prior_3_high": 1.07,
-      "target_ohlc": {
-        "open": 1.0,
-        "high": 1.01,
-        "low": 0.95,
-        "close": 0.98
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 4,
-      "bucket": "2025与2026双重低位",
       "code": "00762",
       "name": "中国联通",
-      "target_session": "2026-12-07",
-      "close": 5.25,
+      "target_session": "2026-12-08",
+      "close": 5.205,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -149,26 +77,26 @@
       ],
       "reference_low": 5.15,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 1.94,
-      "today_close_vs_reference_pct": 1.94,
-      "prior_3_high": 5.435,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 0.97,
+      "today_close_vs_reference_pct": 1.07,
+      "prior_3_high": 5.38,
       "target_ohlc": {
-        "open": 5.28,
-        "high": 5.325,
-        "low": 5.25,
-        "close": 5.25
+        "open": 5.25,
+        "high": 5.33,
+        "low": 5.2,
+        "close": 5.205
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 5,
+      "rank": 3,
       "bucket": "2025与2026双重低位",
       "code": "03323",
       "name": "中国建材",
-      "target_session": "2026-12-07",
-      "close": 2.725,
+      "target_session": "2026-12-08",
+      "close": 2.705,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -182,26 +110,59 @@
       ],
       "reference_low": 2.425,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 11.13,
-      "today_close_vs_reference_pct": 12.37,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 9.9,
+      "today_close_vs_reference_pct": 11.55,
       "prior_3_high": 2.87,
       "target_ohlc": {
-        "open": 2.74,
-        "high": 2.77,
-        "low": 2.695,
-        "close": 2.725
+        "open": 2.73,
+        "high": 2.74,
+        "low": 2.665,
+        "close": 2.705
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "bucket": "2025与2026双重低位",
+      "code": "00152",
+      "name": "深圳国际",
+      "target_session": "2026-12-08",
+      "close": 3.915,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 3.89,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 0.13,
+      "today_close_vs_reference_pct": 0.64,
+      "prior_3_high": 4.055,
+      "target_ohlc": {
+        "open": 3.97,
+        "high": 3.995,
+        "low": 3.895,
+        "close": 3.915
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 5,
       "bucket": "2025与2026双重低位",
       "code": "03931",
       "name": "中创新航",
-      "target_session": "2026-12-07",
-      "close": 10.32,
+      "target_session": "2026-12-08",
+      "close": 10.19,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -215,125 +176,26 @@
       ],
       "reference_low": 10.16,
       "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.3,
-      "today_close_vs_reference_pct": 1.57,
-      "prior_3_high": 11.35,
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": -1.48,
+      "today_close_vs_reference_pct": 0.3,
+      "prior_3_high": 11.14,
       "target_ohlc": {
-        "open": 10.29,
-        "high": 10.53,
-        "low": 10.19,
-        "close": 10.32
+        "open": 10.35,
+        "high": 10.35,
+        "low": 10.01,
+        "close": 10.19
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 7,
-      "bucket": "2025与2026双重低位",
-      "code": "00881",
-      "name": "中升控股",
-      "target_session": "2026-12-07",
-      "close": 1.505,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 1.405,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.36,
-      "today_close_vs_reference_pct": 7.12,
-      "prior_3_high": 1.66,
-      "target_ohlc": {
-        "open": 1.41,
-        "high": 1.56,
-        "low": 1.41,
-        "close": 1.505
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 8,
-      "bucket": "2025与2026双重低位",
-      "code": "01999",
-      "name": "敏华控股",
-      "target_session": "2026-12-07",
-      "close": 1.965,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 1.95,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": -0.77,
-      "today_close_vs_reference_pct": 0.77,
-      "prior_3_high": 2.08,
-      "target_ohlc": {
-        "open": 1.96,
-        "high": 1.995,
-        "low": 1.935,
-        "close": 1.965
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 9,
-      "bucket": "2025与2026双重低位",
-      "code": "00101",
-      "name": "恒隆地产",
-      "target_session": "2026-12-07",
-      "close": 6.01,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 5.99,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": -0.42,
-      "today_close_vs_reference_pct": 0.33,
-      "prior_3_high": 6.11,
-      "target_ohlc": {
-        "open": 5.99,
-        "high": 6.06,
-        "low": 5.965,
-        "close": 6.01
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "bucket": "2025与2026双重低位",
       "code": "09868",
       "name": "小鹏汽车",
-      "target_session": "2026-12-07",
-      "close": 32.24,
+      "target_session": "2026-12-08",
+      "close": 31.92,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -347,26 +209,26 @@
       ],
       "reference_low": 31.5,
       "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.57,
-      "today_close_vs_reference_pct": 2.35,
-      "prior_3_high": 34.88,
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": -0.38,
+      "today_close_vs_reference_pct": 1.33,
+      "prior_3_high": 33.16,
       "target_ohlc": {
-        "open": 31.82,
-        "high": 32.88,
-        "low": 31.68,
-        "close": 32.24
+        "open": 31.94,
+        "high": 32.36,
+        "low": 31.38,
+        "close": 31.92
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 11,
+      "rank": 7,
       "bucket": "2025与2026双重低位",
-      "code": "02238",
-      "name": "广汽集团",
-      "target_session": "2026-12-07",
-      "close": 1.785,
+      "code": "00881",
+      "name": "中升控股",
+      "target_session": "2026-12-08",
+      "close": 1.56,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -378,28 +240,61 @@
       "notes": [
         "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 1.75,
-      "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
-      "today_low_vs_reference_pct": 0.86,
-      "today_close_vs_reference_pct": 2.0,
-      "prior_3_high": 1.815,
+      "reference_low": 1.405,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 7.12,
+      "today_close_vs_reference_pct": 11.03,
+      "prior_3_high": 1.565,
       "target_ohlc": {
-        "open": 1.765,
-        "high": 1.8,
-        "low": 1.765,
-        "close": 1.785
+        "open": 1.52,
+        "high": 1.59,
+        "low": 1.505,
+        "close": 1.56
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 12,
+      "rank": 8,
+      "bucket": "2025与2026双重低位",
+      "code": "02333",
+      "name": "长城汽车",
+      "target_session": "2026-12-08",
+      "close": 5.15,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 5.0,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 1.7,
+      "today_close_vs_reference_pct": 3.0,
+      "prior_3_high": 5.305,
+      "target_ohlc": {
+        "open": 5.175,
+        "high": 5.185,
+        "low": 5.085,
+        "close": 5.15
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 9,
       "bucket": "2025与2026双重低位",
       "code": "01833",
       "name": "平安好医生",
-      "target_session": "2026-12-07",
-      "close": 4.845,
+      "target_session": "2026-12-08",
+      "close": 4.855,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -413,15 +308,114 @@
       ],
       "reference_low": 4.635,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 2.8,
-      "today_close_vs_reference_pct": 4.53,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 3.56,
+      "today_close_vs_reference_pct": 4.75,
       "prior_3_high": 4.96,
       "target_ohlc": {
-        "open": 4.765,
-        "high": 4.96,
-        "low": 4.765,
-        "close": 4.845
+        "open": 4.84,
+        "high": 4.89,
+        "low": 4.8,
+        "close": 4.855
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 10,
+      "bucket": "2025与2026双重低位",
+      "code": "02498",
+      "name": "速腾聚创",
+      "target_session": "2026-12-08",
+      "close": 12.7,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 12.36,
+      "reference_low_date": "2026-12-07",
+      "low_age_sessions": 1,
+      "today_low_vs_reference_pct": -1.54,
+      "today_close_vs_reference_pct": 2.75,
+      "prior_3_high": 13.77,
+      "target_ohlc": {
+        "open": 12.57,
+        "high": 12.8,
+        "low": 12.17,
+        "close": 12.7
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 11,
+      "bucket": "2025与2026双重低位",
+      "code": "01999",
+      "name": "敏华控股",
+      "target_session": "2026-12-08",
+      "close": 1.995,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 1.935,
+      "reference_low_date": "2026-12-07",
+      "low_age_sessions": 1,
+      "today_low_vs_reference_pct": 0.52,
+      "today_close_vs_reference_pct": 3.1,
+      "prior_3_high": 2.08,
+      "target_ohlc": {
+        "open": 1.96,
+        "high": 2.005,
+        "low": 1.945,
+        "close": 1.995
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 12,
+      "bucket": "2025与2026双重低位",
+      "code": "00780",
+      "name": "同程旅行",
+      "target_session": "2026-12-08",
+      "close": 8.22,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 7.85,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 2.99,
+      "today_close_vs_reference_pct": 4.71,
+      "prior_3_high": 8.455,
+      "target_ohlc": {
+        "open": 8.29,
+        "high": 8.375,
+        "low": 8.085,
+        "close": 8.22
       },
       "previous_year_low": true,
       "current_year_low": true
@@ -429,10 +423,76 @@
     {
       "rank": 13,
       "bucket": "2025与2026双重低位",
+      "code": "01024",
+      "name": "快手",
+      "target_session": "2026-12-08",
+      "close": 20.9,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 19.33,
+      "reference_low_date": "2026-11-24",
+      "low_age_sessions": 10,
+      "today_low_vs_reference_pct": 6.26,
+      "today_close_vs_reference_pct": 8.12,
+      "prior_3_high": 21.86,
+      "target_ohlc": {
+        "open": 20.8,
+        "high": 21.24,
+        "low": 20.54,
+        "close": 20.9
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 14,
+      "bucket": "2025与2026双重低位",
+      "code": "09698",
+      "name": "万国数据",
+      "target_session": "2026-12-08",
+      "close": 12.89,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 12.01,
+      "reference_low_date": "2026-11-27",
+      "low_age_sessions": 7,
+      "today_low_vs_reference_pct": 4.83,
+      "today_close_vs_reference_pct": 7.33,
+      "prior_3_high": 13.66,
+      "target_ohlc": {
+        "open": 12.84,
+        "high": 13.04,
+        "low": 12.59,
+        "close": 12.89
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 15,
+      "bucket": "2025与2026双重低位",
       "code": "00968",
       "name": "信义光能",
-      "target_session": "2026-12-07",
-      "close": 1.65,
+      "target_session": "2026-12-08",
+      "close": 1.675,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -448,81 +508,15 @@
       ],
       "reference_low": 1.615,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 0.0,
-      "today_close_vs_reference_pct": 2.17,
-      "prior_3_high": 1.72,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 0.93,
+      "today_close_vs_reference_pct": 3.72,
+      "prior_3_high": 1.695,
       "target_ohlc": {
-        "open": 1.625,
-        "high": 1.675,
-        "low": 1.615,
-        "close": 1.65
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 14,
-      "bucket": "2025与2026双重低位",
-      "code": "01478",
-      "name": "丘钛科技",
-      "target_session": "2026-12-07",
-      "close": 3.61,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 3.485,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 2.44,
-      "today_close_vs_reference_pct": 3.59,
-      "prior_3_high": 3.955,
-      "target_ohlc": {
-        "open": 3.605,
-        "high": 3.69,
-        "low": 3.57,
-        "close": 3.61
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 15,
-      "bucket": "2025与2026双重低位",
-      "code": "02333",
-      "name": "长城汽车",
-      "target_session": "2026-12-07",
-      "close": 5.185,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 5.0,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.2,
-      "today_close_vs_reference_pct": 3.7,
-      "prior_3_high": 5.48,
-      "target_ohlc": {
-        "open": 5.05,
-        "high": 5.275,
-        "low": 5.01,
-        "close": 5.185
+        "open": 1.65,
+        "high": 1.68,
+        "low": 1.63,
+        "close": 1.675
       },
       "previous_year_low": true,
       "current_year_low": true
@@ -530,241 +524,10 @@
     {
       "rank": 16,
       "bucket": "2025与2026双重低位",
-      "code": "00371",
-      "name": "北控水务集团",
-      "target_session": "2026-12-07",
-      "close": 1.36,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 1.33,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.0,
-      "today_close_vs_reference_pct": 2.26,
-      "prior_3_high": 1.425,
-      "target_ohlc": {
-        "open": 1.34,
-        "high": 1.37,
-        "low": 1.33,
-        "close": 1.36
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 17,
-      "bucket": "2025与2026双重低位",
-      "code": "00152",
-      "name": "深圳国际",
-      "target_session": "2026-12-07",
-      "close": 3.99,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 3.89,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.77,
-      "today_close_vs_reference_pct": 2.57,
-      "prior_3_high": 4.175,
-      "target_ohlc": {
-        "open": 3.93,
-        "high": 4.055,
-        "low": 3.92,
-        "close": 3.99
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 18,
-      "bucket": "2025与2026双重低位",
-      "code": "01024",
-      "name": "快手",
-      "target_session": "2026-12-07",
-      "close": 20.7,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 19.33,
-      "reference_low_date": "2026-11-24",
-      "low_age_sessions": 9,
-      "today_low_vs_reference_pct": 6.05,
-      "today_close_vs_reference_pct": 7.09,
-      "prior_3_high": 21.86,
-      "target_ohlc": {
-        "open": 20.82,
-        "high": 21.44,
-        "low": 20.5,
-        "close": 20.7
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 19,
-      "bucket": "2025与2026双重低位",
-      "code": "09698",
-      "name": "万国数据",
-      "target_session": "2026-12-07",
-      "close": 12.83,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 12.01,
-      "reference_low_date": "2026-11-27",
-      "low_age_sessions": 6,
-      "today_low_vs_reference_pct": 2.75,
-      "today_close_vs_reference_pct": 6.83,
-      "prior_3_high": 13.68,
-      "target_ohlc": {
-        "open": 12.34,
-        "high": 13.22,
-        "low": 12.34,
-        "close": 12.83
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 20,
-      "bucket": "2025与2026双重低位",
-      "code": "00390",
-      "name": "中国中铁",
-      "target_session": "2026-12-07",
-      "close": 2.65,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 2.58,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.19,
-      "today_close_vs_reference_pct": 2.71,
-      "prior_3_high": 2.75,
-      "target_ohlc": {
-        "open": 2.595,
-        "high": 2.67,
-        "low": 2.585,
-        "close": 2.65
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 21,
-      "bucket": "2025与2026双重低位",
-      "code": "00780",
-      "name": "同程旅行",
-      "target_session": "2026-12-07",
-      "close": 8.31,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 7.85,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.0,
-      "today_close_vs_reference_pct": 5.86,
-      "prior_3_high": 8.62,
-      "target_ohlc": {
-        "open": 7.85,
-        "high": 8.455,
-        "low": 7.85,
-        "close": 8.31
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 22,
-      "bucket": "2025与2026双重低位",
-      "code": "02727",
-      "name": "上海电气",
-      "target_session": "2026-12-07",
-      "close": 2.0,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 1.905,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 4.72,
-      "today_close_vs_reference_pct": 4.99,
-      "prior_3_high": 2.13,
-      "target_ohlc": {
-        "open": 1.995,
-        "high": 2.035,
-        "low": 1.995,
-        "close": 2.0
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 23,
-      "bucket": "2025与2026双重低位",
-      "code": "00285",
-      "name": "比亚迪电子",
-      "target_session": "2026-12-07",
-      "close": 17.64,
+      "code": "01478",
+      "name": "丘钛科技",
+      "target_session": "2026-12-08",
+      "close": 3.685,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -778,28 +541,100 @@
       "notes": [
         "第二次回踩最低价不低于前低且距前低≤2%，收阳且收盘高于前日"
       ],
+      "reference_low": 3.485,
+      "reference_low_date": "2026-11-23",
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 1.87,
+      "today_close_vs_reference_pct": 5.74,
+      "prior_3_high": 3.885,
+      "target_ohlc": {
+        "open": 3.62,
+        "high": 3.695,
+        "low": 3.55,
+        "close": 3.685
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 17,
+      "bucket": "2025与2026双重低位",
+      "code": "00285",
+      "name": "比亚迪电子",
+      "target_session": "2026-12-08",
+      "close": 17.46,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": true,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [
+        "2B假跌破收回"
+      ],
+      "notes": [
+        "盘中跌破前20日低价不超过3%，收盘重新站上该价；仍需后续确认"
+      ],
       "reference_low": 17.07,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 0.88,
-      "today_close_vs_reference_pct": 3.34,
-      "prior_3_high": 18.9,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": -1.58,
+      "today_close_vs_reference_pct": 2.28,
+      "prior_3_high": 18.1,
       "target_ohlc": {
-        "open": 17.48,
-        "high": 18.0,
-        "low": 17.22,
-        "close": 17.64
+        "open": 17.58,
+        "high": 17.59,
+        "low": 16.8,
+        "close": 17.46
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 24,
+      "rank": 18,
       "bucket": "2025与2026双重低位",
-      "code": "00175",
-      "name": "吉利汽车",
-      "target_session": "2026-12-07",
-      "close": 12.23,
+      "code": "02238",
+      "name": "广汽集团",
+      "target_session": "2026-12-08",
+      "close": 1.835,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": true,
+        "breakdown": false,
+        "strength": true
+      },
+      "signal_labels": [
+        "二次回踩不破前低",
+        "底部附近局部价格转强"
+      ],
+      "notes": [
+        "第二次回踩最低价不低于前低且距前低≤2%，收阳且收盘高于前日",
+        "底部附近，收阳且收盘突破前三个交易日最高价"
+      ],
+      "reference_low": 1.75,
+      "reference_low_date": "2026-11-26",
+      "low_age_sessions": 8,
+      "today_low_vs_reference_pct": 1.14,
+      "today_close_vs_reference_pct": 4.86,
+      "prior_3_high": 1.81,
+      "target_ohlc": {
+        "open": 1.78,
+        "high": 1.85,
+        "low": 1.77,
+        "close": 1.835
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 19,
+      "bucket": "2025与2026双重低位",
+      "code": "00020",
+      "name": "商汤",
+      "target_session": "2026-12-08",
+      "close": 1.015,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -811,60 +646,27 @@
       "notes": [
         "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 11.76,
-      "reference_low_date": "2026-12-04",
+      "reference_low": 0.95,
+      "reference_low_date": "2026-12-07",
       "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.43,
-      "today_close_vs_reference_pct": 4.0,
-      "prior_3_high": 12.97,
+      "today_low_vs_reference_pct": 2.63,
+      "today_close_vs_reference_pct": 6.84,
+      "prior_3_high": 1.07,
       "target_ohlc": {
-        "open": 11.99,
-        "high": 12.42,
-        "low": 11.81,
-        "close": 12.23
+        "open": 0.98,
+        "high": 1.015,
+        "low": 0.975,
+        "close": 1.015
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 25,
-      "bucket": "2025与2026双重低位",
-      "code": "00241",
-      "name": "阿里健康",
-      "target_session": "2026-12-07",
-      "close": 2.685,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 2.495,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 5.01,
-      "today_close_vs_reference_pct": 7.62,
-      "prior_3_high": 2.675,
-      "target_ohlc": {
-        "open": 2.66,
-        "high": 2.725,
-        "low": 2.62,
-        "close": 2.685
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 26,
+      "rank": 20,
       "bucket": "2025与2026双重低位",
       "code": "00151",
       "name": "中国旺旺",
-      "target_session": "2026-12-07",
+      "target_session": "2026-12-08",
       "close": 2.31,
       "analysis_status": "analyzed",
       "signals": {
@@ -879,26 +681,191 @@
       ],
       "reference_low": 2.205,
       "reference_low_date": "2026-12-02",
-      "low_age_sessions": 3,
-      "today_low_vs_reference_pct": 2.04,
+      "low_age_sessions": 4,
+      "today_low_vs_reference_pct": 3.85,
       "today_close_vs_reference_pct": 4.76,
-      "prior_3_high": 2.31,
+      "prior_3_high": 2.32,
       "target_ohlc": {
-        "open": 2.295,
-        "high": 2.32,
-        "low": 2.25,
+        "open": 2.315,
+        "high": 2.345,
+        "low": 2.29,
         "close": 2.31
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 27,
+      "rank": 21,
+      "bucket": "2025与2026双重低位",
+      "code": "00390",
+      "name": "中国中铁",
+      "target_session": "2026-12-08",
+      "close": 2.68,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 2.58,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 1.94,
+      "today_close_vs_reference_pct": 3.88,
+      "prior_3_high": 2.705,
+      "target_ohlc": {
+        "open": 2.63,
+        "high": 2.68,
+        "low": 2.63,
+        "close": 2.68
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 22,
+      "bucket": "2025与2026双重低位",
+      "code": "00175",
+      "name": "吉利汽车",
+      "target_session": "2026-12-08",
+      "close": 12.3,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 11.76,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 3.06,
+      "today_close_vs_reference_pct": 4.59,
+      "prior_3_high": 12.42,
+      "target_ohlc": {
+        "open": 12.26,
+        "high": 12.33,
+        "low": 12.12,
+        "close": 12.3
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 23,
+      "bucket": "2025与2026双重低位",
+      "code": "01157",
+      "name": "中联重科",
+      "target_session": "2026-12-08",
+      "close": 5.125,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 4.98,
+      "reference_low_date": "2026-11-23",
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 2.11,
+      "today_close_vs_reference_pct": 2.91,
+      "prior_3_high": 5.26,
+      "target_ohlc": {
+        "open": 5.09,
+        "high": 5.21,
+        "low": 5.085,
+        "close": 5.125
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 24,
+      "bucket": "2025与2026双重低位",
+      "code": "02727",
+      "name": "上海电气",
+      "target_session": "2026-12-08",
+      "close": 2.06,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 1.905,
+      "reference_low_date": "2026-11-25",
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 4.2,
+      "today_close_vs_reference_pct": 8.14,
+      "prior_3_high": 2.13,
+      "target_ohlc": {
+        "open": 2.015,
+        "high": 2.075,
+        "low": 1.985,
+        "close": 2.06
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 25,
+      "bucket": "2025与2026双重低位",
+      "code": "00371",
+      "name": "北控水务集团",
+      "target_session": "2026-12-08",
+      "close": 1.405,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 1.33,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 2.63,
+      "today_close_vs_reference_pct": 5.64,
+      "prior_3_high": 1.405,
+      "target_ohlc": {
+        "open": 1.37,
+        "high": 1.405,
+        "low": 1.365,
+        "close": 1.405
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 26,
       "bucket": "2025与2026双重低位",
       "code": "00753",
       "name": "中国国航",
-      "target_session": "2026-12-07",
-      "close": 3.44,
+      "target_session": "2026-12-08",
+      "close": 3.49,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -914,191 +881,26 @@
       ],
       "reference_low": 3.275,
       "reference_low_date": "2026-12-02",
-      "low_age_sessions": 3,
-      "today_low_vs_reference_pct": 1.22,
-      "today_close_vs_reference_pct": 5.04,
-      "prior_3_high": 3.425,
+      "low_age_sessions": 4,
+      "today_low_vs_reference_pct": 4.27,
+      "today_close_vs_reference_pct": 6.56,
+      "prior_3_high": 3.48,
       "target_ohlc": {
-        "open": 3.335,
-        "high": 3.48,
-        "low": 3.315,
-        "close": 3.44
+        "open": 3.435,
+        "high": 3.515,
+        "low": 3.415,
+        "close": 3.49
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 28,
-      "bucket": "2025与2026双重低位",
-      "code": "06060",
-      "name": "众安在线",
-      "target_session": "2026-12-07",
-      "close": 8.395,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 8.02,
-      "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
-      "today_low_vs_reference_pct": 2.37,
-      "today_close_vs_reference_pct": 4.68,
-      "prior_3_high": 8.78,
-      "target_ohlc": {
-        "open": 8.37,
-        "high": 8.465,
-        "low": 8.21,
-        "close": 8.395
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 29,
-      "bucket": "2025与2026双重低位",
-      "code": "01157",
-      "name": "中联重科",
-      "target_session": "2026-12-07",
-      "close": 5.13,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 4.98,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 2.01,
-      "today_close_vs_reference_pct": 3.01,
-      "prior_3_high": 5.305,
-      "target_ohlc": {
-        "open": 5.08,
-        "high": 5.21,
-        "low": 5.08,
-        "close": 5.13
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 30,
-      "bucket": "2025与2026双重低位",
-      "code": "00960",
-      "name": "龙湖集团",
-      "target_session": "2026-12-07",
-      "close": 3.62,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 3.205,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 11.08,
-      "today_close_vs_reference_pct": 12.95,
-      "prior_3_high": 3.885,
-      "target_ohlc": {
-        "open": 3.62,
-        "high": 3.765,
-        "low": 3.56,
-        "close": 3.62
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 31,
-      "bucket": "2025与2026双重低位",
-      "code": "09660",
-      "name": "地平线机器人",
-      "target_session": "2026-12-07",
-      "close": 3.22,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 2.825,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 5.49,
-      "today_close_vs_reference_pct": 13.98,
-      "prior_3_high": 3.255,
-      "target_ohlc": {
-        "open": 3.02,
-        "high": 3.325,
-        "low": 2.98,
-        "close": 3.22
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 32,
-      "bucket": "2025与2026双重低位",
-      "code": "01128",
-      "name": "永利澳门",
-      "target_session": "2026-12-07",
-      "close": 3.79,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 3.64,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 0.55,
-      "today_close_vs_reference_pct": 4.12,
-      "prior_3_high": 3.98,
-      "target_ohlc": {
-        "open": 3.68,
-        "high": 3.805,
-        "low": 3.66,
-        "close": 3.79
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 33,
+      "rank": 27,
       "bucket": "2025与2026双重低位",
       "code": "01928",
       "name": "金沙中国",
-      "target_session": "2026-12-07",
-      "close": 10.23,
+      "target_session": "2026-12-08",
+      "close": 10.16,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1112,26 +914,127 @@
       ],
       "reference_low": 9.6,
       "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 1.04,
-      "today_close_vs_reference_pct": 6.56,
-      "prior_3_high": 10.47,
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 4.48,
+      "today_close_vs_reference_pct": 5.83,
+      "prior_3_high": 10.27,
       "target_ohlc": {
-        "open": 9.74,
-        "high": 10.27,
-        "low": 9.7,
-        "close": 10.23
+        "open": 10.17,
+        "high": 10.22,
+        "low": 10.03,
+        "close": 10.16
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 34,
+      "rank": 28,
+      "bucket": "2025与2026双重低位",
+      "code": "06060",
+      "name": "众安在线",
+      "target_session": "2026-12-08",
+      "close": 8.565,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 8.02,
+      "reference_low_date": "2026-11-26",
+      "low_age_sessions": 8,
+      "today_low_vs_reference_pct": 3.74,
+      "today_close_vs_reference_pct": 6.8,
+      "prior_3_high": 8.725,
+      "target_ohlc": {
+        "open": 8.47,
+        "high": 8.565,
+        "low": 8.32,
+        "close": 8.565
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 29,
+      "bucket": "2025与2026双重低位",
+      "code": "09660",
+      "name": "地平线机器人",
+      "target_session": "2026-12-08",
+      "close": 3.245,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 2.825,
+      "reference_low_date": "2026-11-25",
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 11.33,
+      "today_close_vs_reference_pct": 14.87,
+      "prior_3_high": 3.325,
+      "target_ohlc": {
+        "open": 3.24,
+        "high": 3.28,
+        "low": 3.145,
+        "close": 3.245
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 30,
+      "bucket": "2025与2026双重低位",
+      "code": "01128",
+      "name": "永利澳门",
+      "target_session": "2026-12-08",
+      "close": 3.835,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": true
+      },
+      "signal_labels": [
+        "底部附近局部价格转强"
+      ],
+      "notes": [
+        "底部附近，收阳且收盘突破前三个交易日最高价"
+      ],
+      "reference_low": 3.64,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 3.02,
+      "today_close_vs_reference_pct": 5.36,
+      "prior_3_high": 3.83,
+      "target_ohlc": {
+        "open": 3.79,
+        "high": 3.84,
+        "low": 3.75,
+        "close": 3.835
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 31,
       "bucket": "2025与2026双重低位",
       "code": "00763",
       "name": "中兴通讯",
-      "target_session": "2026-12-07",
-      "close": 18.11,
+      "target_session": "2026-12-08",
+      "close": 18.36,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1145,26 +1048,26 @@
       ],
       "reference_low": 17.19,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 4.01,
-      "today_close_vs_reference_pct": 5.35,
-      "prior_3_high": 18.94,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 3.32,
+      "today_close_vs_reference_pct": 6.81,
+      "prior_3_high": 18.88,
       "target_ohlc": {
-        "open": 18.02,
-        "high": 18.44,
-        "low": 17.88,
-        "close": 18.11
+        "open": 18.01,
+        "high": 18.51,
+        "low": 17.76,
+        "close": 18.36
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 35,
+      "rank": 32,
       "bucket": "2025与2026双重低位",
       "code": "02331",
       "name": "李宁",
-      "target_session": "2026-12-07",
-      "close": 12.81,
+      "target_session": "2026-12-08",
+      "close": 12.84,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1178,26 +1081,26 @@
       ],
       "reference_low": 11.89,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 5.13,
-      "today_close_vs_reference_pct": 7.74,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 6.81,
+      "today_close_vs_reference_pct": 7.99,
       "prior_3_high": 13.2,
       "target_ohlc": {
-        "open": 12.5,
-        "high": 12.99,
-        "low": 12.5,
-        "close": 12.81
+        "open": 12.74,
+        "high": 13.0,
+        "low": 12.7,
+        "close": 12.84
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 36,
+      "rank": 33,
       "bucket": "2025与2026双重低位",
       "code": "00688",
       "name": "中国海外发展",
-      "target_session": "2026-12-07",
-      "close": 11.01,
+      "target_session": "2026-12-08",
+      "close": 11.21,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1211,26 +1114,26 @@
       ],
       "reference_low": 10.42,
       "reference_low_date": "2026-11-24",
-      "low_age_sessions": 9,
-      "today_low_vs_reference_pct": 3.26,
-      "today_close_vs_reference_pct": 5.66,
-      "prior_3_high": 11.39,
+      "low_age_sessions": 10,
+      "today_low_vs_reference_pct": 4.89,
+      "today_close_vs_reference_pct": 7.58,
+      "prior_3_high": 11.29,
       "target_ohlc": {
-        "open": 10.88,
-        "high": 11.16,
-        "low": 10.76,
-        "close": 11.01
+        "open": 11.1,
+        "high": 11.34,
+        "low": 10.93,
+        "close": 11.21
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 37,
+      "rank": 34,
       "bucket": "2025与2026双重低位",
       "code": "00384",
       "name": "中国燃气",
-      "target_session": "2026-12-07",
-      "close": 4.885,
+      "target_session": "2026-12-08",
+      "close": 5.02,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1244,158 +1147,26 @@
       ],
       "reference_low": 4.505,
       "reference_low_date": "2026-11-24",
-      "low_age_sessions": 9,
-      "today_low_vs_reference_pct": 5.88,
-      "today_close_vs_reference_pct": 8.44,
+      "low_age_sessions": 10,
+      "today_low_vs_reference_pct": 8.88,
+      "today_close_vs_reference_pct": 11.43,
       "prior_3_high": 5.015,
       "target_ohlc": {
-        "open": 4.815,
-        "high": 4.92,
-        "low": 4.77,
-        "close": 4.885
+        "open": 4.92,
+        "high": 5.065,
+        "low": 4.905,
+        "close": 5.02
       },
       "previous_year_low": true,
       "current_year_low": true
     },
     {
-      "rank": 38,
-      "bucket": "仅2026年低位",
-      "code": "02611",
-      "name": "国泰海通",
-      "target_session": "2026-12-07",
-      "close": 11.54,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 11.31,
-      "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
-      "today_low_vs_reference_pct": 1.41,
-      "today_close_vs_reference_pct": 2.03,
-      "prior_3_high": 12.33,
-      "target_ohlc": {
-        "open": 11.6,
-        "high": 11.74,
-        "low": 11.47,
-        "close": 11.54
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 39,
-      "bucket": "仅2026年低位",
-      "code": "00425",
-      "name": "敏实集团",
-      "target_session": "2026-12-07",
-      "close": 22.06,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 20.52,
-      "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
-      "today_low_vs_reference_pct": 4.09,
-      "today_close_vs_reference_pct": 7.5,
-      "prior_3_high": 22.86,
-      "target_ohlc": {
-        "open": 22.18,
-        "high": 22.36,
-        "low": 21.36,
-        "close": 22.06
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 40,
-      "bucket": "仅2026年低位",
-      "code": "01133",
-      "name": "哈尔滨电气",
-      "target_session": "2026-12-07",
-      "close": 9.74,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 8.5,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 14.06,
-      "today_close_vs_reference_pct": 14.59,
-      "prior_3_high": 10.33,
-      "target_ohlc": {
-        "open": 10.29,
-        "high": 10.29,
-        "low": 9.695,
-        "close": 9.74
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 41,
-      "bucket": "仅2026年低位",
-      "code": "00856",
-      "name": "伟仕佳杰",
-      "target_session": "2026-12-07",
-      "close": 6.635,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 6.2,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 7.02,
-      "today_close_vs_reference_pct": 7.02,
-      "prior_3_high": 7.34,
-      "target_ohlc": {
-        "open": 6.7,
-        "high": 6.775,
-        "low": 6.635,
-        "close": 6.635
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 42,
+      "rank": 35,
       "bucket": "仅2026年低位",
       "code": "01072",
       "name": "东方电气",
-      "target_session": "2026-12-07",
-      "close": 14.04,
+      "target_session": "2026-12-08",
+      "close": 14.5,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1409,26 +1180,26 @@
       ],
       "reference_low": 13.4,
       "reference_low_date": "2026-11-27",
-      "low_age_sessions": 6,
-      "today_low_vs_reference_pct": 3.51,
-      "today_close_vs_reference_pct": 4.78,
+      "low_age_sessions": 7,
+      "today_low_vs_reference_pct": 3.81,
+      "today_close_vs_reference_pct": 8.21,
       "prior_3_high": 14.84,
       "target_ohlc": {
-        "open": 14.36,
-        "high": 14.36,
-        "low": 13.87,
-        "close": 14.04
+        "open": 14.0,
+        "high": 14.62,
+        "low": 13.91,
+        "close": 14.5
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 43,
+      "rank": 36,
       "bucket": "仅2026年低位",
-      "code": "06088",
-      "name": "鸿腾精密",
-      "target_session": "2026-12-07",
-      "close": 2.18,
+      "code": "02600",
+      "name": "中国铝业",
+      "target_session": "2026-12-08",
+      "close": 6.07,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1440,28 +1211,28 @@
       "notes": [
         "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 2.0,
+      "reference_low": 5.72,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 7.5,
-      "today_close_vs_reference_pct": 9.0,
-      "prior_3_high": 2.455,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 5.86,
+      "today_close_vs_reference_pct": 6.12,
+      "prior_3_high": 6.355,
       "target_ohlc": {
-        "open": 2.225,
-        "high": 2.23,
-        "low": 2.15,
-        "close": 2.18
+        "open": 6.095,
+        "high": 6.19,
+        "low": 6.055,
+        "close": 6.07
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 44,
+      "rank": 37,
       "bucket": "仅2026年低位",
       "code": "02208",
       "name": "金风科技",
-      "target_session": "2026-12-07",
-      "close": 6.29,
+      "target_session": "2026-12-08",
+      "close": 6.465,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1475,26 +1246,26 @@
       ],
       "reference_low": 6.02,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 3.41,
-      "today_close_vs_reference_pct": 4.49,
-      "prior_3_high": 6.76,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 2.74,
+      "today_close_vs_reference_pct": 7.39,
+      "prior_3_high": 6.6,
       "target_ohlc": {
-        "open": 6.29,
-        "high": 6.385,
-        "low": 6.225,
-        "close": 6.29
+        "open": 6.24,
+        "high": 6.48,
+        "low": 6.185,
+        "close": 6.465
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 45,
+      "rank": 38,
       "bucket": "仅2026年低位",
       "code": "00358",
       "name": "江西铜业股份",
-      "target_session": "2026-12-07",
-      "close": 19.44,
+      "target_session": "2026-12-08",
+      "close": 19.99,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1508,59 +1279,61 @@
       ],
       "reference_low": 18.55,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 3.34,
-      "today_close_vs_reference_pct": 4.8,
-      "prior_3_high": 20.86,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 3.56,
+      "today_close_vs_reference_pct": 7.76,
+      "prior_3_high": 20.76,
       "target_ohlc": {
-        "open": 19.3,
-        "high": 19.62,
-        "low": 19.17,
-        "close": 19.44
+        "open": 19.33,
+        "high": 20.1,
+        "low": 19.21,
+        "close": 19.99
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 46,
+      "rank": 39,
       "bucket": "仅2026年低位",
       "code": "01357",
       "name": "美图公司",
-      "target_session": "2026-12-07",
-      "close": 3.365,
+      "target_session": "2026-12-08",
+      "close": 3.445,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
         "retest": false,
         "breakdown": false,
-        "strength": false
+        "strength": true
       },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
+      "signal_labels": [
+        "底部附近局部价格转强"
       ],
-      "reference_low": 3.185,
-      "reference_low_date": "2026-12-04",
+      "notes": [
+        "底部附近，收阳且收盘突破前三个交易日最高价"
+      ],
+      "reference_low": 3.17,
+      "reference_low_date": "2026-12-07",
       "low_age_sessions": 1,
-      "today_low_vs_reference_pct": -0.47,
-      "today_close_vs_reference_pct": 5.65,
-      "prior_3_high": 3.48,
+      "today_low_vs_reference_pct": 5.21,
+      "today_close_vs_reference_pct": 8.68,
+      "prior_3_high": 3.43,
       "target_ohlc": {
-        "open": 3.195,
-        "high": 3.43,
-        "low": 3.17,
-        "close": 3.365
+        "open": 3.385,
+        "high": 3.455,
+        "low": 3.335,
+        "close": 3.445
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 47,
+      "rank": 40,
       "bucket": "仅2026年低位",
       "code": "02228",
       "name": "晶泰控股",
-      "target_session": "2026-12-07",
-      "close": 4.72,
+      "target_session": "2026-12-08",
+      "close": 4.825,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1574,26 +1347,191 @@
       ],
       "reference_low": 4.365,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
+      "low_age_sessions": 9,
       "today_low_vs_reference_pct": 6.07,
-      "today_close_vs_reference_pct": 8.13,
+      "today_close_vs_reference_pct": 10.54,
       "prior_3_high": 5.25,
       "target_ohlc": {
-        "open": 4.67,
-        "high": 4.885,
+        "open": 4.72,
+        "high": 4.855,
         "low": 4.63,
-        "close": 4.72
+        "close": 4.825
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 48,
+      "rank": 41,
+      "bucket": "仅2026年低位",
+      "code": "01378",
+      "name": "中国宏桥",
+      "target_session": "2026-12-08",
+      "close": 17.32,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 15.98,
+      "reference_low_date": "2026-11-25",
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 6.32,
+      "today_close_vs_reference_pct": 8.39,
+      "prior_3_high": 17.44,
+      "target_ohlc": {
+        "open": 17.1,
+        "high": 17.43,
+        "low": 16.99,
+        "close": 17.32
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 42,
+      "bucket": "仅2026年低位",
+      "code": "02400",
+      "name": "心动公司",
+      "target_session": "2026-12-08",
+      "close": 37.7,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 34.32,
+      "reference_low_date": "2026-12-04",
+      "low_age_sessions": 2,
+      "today_low_vs_reference_pct": 6.88,
+      "today_close_vs_reference_pct": 9.85,
+      "prior_3_high": 37.98,
+      "target_ohlc": {
+        "open": 37.36,
+        "high": 37.88,
+        "low": 36.68,
+        "close": 37.7
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 43,
+      "bucket": "仅2026年低位",
+      "code": "02611",
+      "name": "国泰海通",
+      "target_session": "2026-12-08",
+      "close": 11.82,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 11.31,
+      "reference_low_date": "2026-11-26",
+      "low_age_sessions": 8,
+      "today_low_vs_reference_pct": 2.12,
+      "today_close_vs_reference_pct": 4.51,
+      "prior_3_high": 12.23,
+      "target_ohlc": {
+        "open": 11.55,
+        "high": 11.88,
+        "low": 11.55,
+        "close": 11.82
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 44,
+      "bucket": "仅2026年低位",
+      "code": "00425",
+      "name": "敏实集团",
+      "target_session": "2026-12-08",
+      "close": 22.48,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 20.52,
+      "reference_low_date": "2026-11-26",
+      "low_age_sessions": 8,
+      "today_low_vs_reference_pct": 4.78,
+      "today_close_vs_reference_pct": 9.55,
+      "prior_3_high": 22.52,
+      "target_ohlc": {
+        "open": 21.6,
+        "high": 22.64,
+        "low": 21.5,
+        "close": 22.48
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 45,
+      "bucket": "仅2026年低位",
+      "code": "00856",
+      "name": "伟仕佳杰",
+      "target_session": "2026-12-08",
+      "close": 6.72,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 6.2,
+      "reference_low_date": "2026-11-25",
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 5.48,
+      "today_close_vs_reference_pct": 8.39,
+      "prior_3_high": 7.34,
+      "target_ohlc": {
+        "open": 6.635,
+        "high": 6.745,
+        "low": 6.54,
+        "close": 6.72
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 46,
       "bucket": "仅2026年低位",
       "code": "06886",
       "name": "华泰证券",
-      "target_session": "2026-12-07",
-      "close": 13.24,
+      "target_session": "2026-12-08",
+      "close": 13.62,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1609,191 +1547,26 @@
       ],
       "reference_low": 12.9,
       "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
+      "low_age_sessions": 8,
       "today_low_vs_reference_pct": 1.71,
-      "today_close_vs_reference_pct": 2.64,
-      "prior_3_high": 13.9,
+      "today_close_vs_reference_pct": 5.58,
+      "prior_3_high": 13.8,
       "target_ohlc": {
-        "open": 13.13,
-        "high": 13.39,
+        "open": 13.12,
+        "high": 13.74,
         "low": 13.12,
-        "close": 13.24
+        "close": 13.62
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 49,
-      "bucket": "仅2026年低位",
-      "code": "02600",
-      "name": "中国铝业",
-      "target_session": "2026-12-07",
-      "close": 6.11,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 5.72,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 5.77,
-      "today_close_vs_reference_pct": 6.82,
-      "prior_3_high": 6.355,
-      "target_ohlc": {
-        "open": 6.05,
-        "high": 6.17,
-        "low": 6.05,
-        "close": 6.11
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 50,
-      "bucket": "仅2026年低位",
-      "code": "01787",
-      "name": "山东黄金",
-      "target_session": "2026-12-07",
-      "close": 16.45,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 14.8,
-      "reference_low_date": "2026-11-20",
-      "low_age_sessions": 11,
-      "today_low_vs_reference_pct": 9.73,
-      "today_close_vs_reference_pct": 11.15,
-      "prior_3_high": 16.92,
-      "target_ohlc": {
-        "open": 16.4,
-        "high": 16.74,
-        "low": 16.24,
-        "close": 16.45
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 51,
-      "bucket": "仅2026年低位",
-      "code": "02400",
-      "name": "心动公司",
-      "target_session": "2026-12-07",
-      "close": 36.88,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 34.32,
-      "reference_low_date": "2026-12-04",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": 1.28,
-      "today_close_vs_reference_pct": 7.46,
-      "prior_3_high": 38.4,
-      "target_ohlc": {
-        "open": 35.02,
-        "high": 37.98,
-        "low": 34.76,
-        "close": 36.88
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 52,
-      "bucket": "仅2026年低位",
-      "code": "01378",
-      "name": "中国宏桥",
-      "target_session": "2026-12-07",
-      "close": 17.12,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 15.98,
-      "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 3.94,
-      "today_close_vs_reference_pct": 7.13,
-      "prior_3_high": 17.44,
-      "target_ohlc": {
-        "open": 16.71,
-        "high": 17.2,
-        "low": 16.61,
-        "close": 17.12
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 53,
-      "bucket": "仅2026年低位",
-      "code": "03908",
-      "name": "中金公司",
-      "target_session": "2026-12-07",
-      "close": 14.63,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 14.22,
-      "reference_low_date": "2026-11-26",
-      "low_age_sessions": 7,
-      "today_low_vs_reference_pct": 0.98,
-      "today_close_vs_reference_pct": 2.88,
-      "prior_3_high": 15.86,
-      "target_ohlc": {
-        "open": 14.55,
-        "high": 14.81,
-        "low": 14.36,
-        "close": 14.63
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 54,
+      "rank": 47,
       "bucket": "仅2026年低位",
       "code": "03993",
       "name": "洛阳钼业",
-      "target_session": "2026-12-07",
-      "close": 10.77,
+      "target_session": "2026-12-08",
+      "close": 11.14,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1807,26 +1580,26 @@
       ],
       "reference_low": 9.855,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 8.27,
-      "today_close_vs_reference_pct": 9.28,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 8.37,
+      "today_close_vs_reference_pct": 13.04,
       "prior_3_high": 11.39,
       "target_ohlc": {
-        "open": 10.8,
-        "high": 10.92,
-        "low": 10.67,
-        "close": 10.77
+        "open": 10.74,
+        "high": 11.3,
+        "low": 10.68,
+        "close": 11.14
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 55,
+      "rank": 48,
       "bucket": "仅2026年低位",
-      "code": "01208",
-      "name": "五矿资源",
-      "target_session": "2026-12-07",
-      "close": 5.985,
+      "code": "03908",
+      "name": "中金公司",
+      "target_session": "2026-12-08",
+      "close": 15.0,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1838,61 +1611,28 @@
       "notes": [
         "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 5.24,
-      "reference_low_date": "2026-11-25",
+      "reference_low": 14.22,
+      "reference_low_date": "2026-11-26",
       "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 11.93,
-      "today_close_vs_reference_pct": 14.22,
-      "prior_3_high": 6.345,
+      "today_low_vs_reference_pct": 2.04,
+      "today_close_vs_reference_pct": 5.49,
+      "prior_3_high": 15.59,
       "target_ohlc": {
-        "open": 5.91,
-        "high": 6.045,
-        "low": 5.865,
-        "close": 5.985
+        "open": 14.7,
+        "high": 15.15,
+        "low": 14.51,
+        "close": 15.0
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 56,
-      "bucket": "仅2026年低位",
-      "code": "02899",
-      "name": "紫金矿业",
-      "target_session": "2026-12-07",
-      "close": 25.08,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 22.3,
-      "reference_low_date": "2026-11-20",
-      "low_age_sessions": 11,
-      "today_low_vs_reference_pct": 11.39,
-      "today_close_vs_reference_pct": 12.47,
-      "prior_3_high": 25.9,
-      "target_ohlc": {
-        "open": 25.1,
-        "high": 25.42,
-        "low": 24.84,
-        "close": 25.08
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 57,
+      "rank": 49,
       "bucket": "仅2026年低位",
       "code": "02628",
       "name": "中国人寿",
-      "target_session": "2026-12-07",
-      "close": 22.8,
+      "target_session": "2026-12-08",
+      "close": 23.06,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1906,26 +1646,59 @@
       ],
       "reference_low": 21.02,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 7.61,
-      "today_close_vs_reference_pct": 8.47,
-      "prior_3_high": 24.14,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 7.04,
+      "today_close_vs_reference_pct": 9.71,
+      "prior_3_high": 23.56,
       "target_ohlc": {
-        "open": 22.68,
-        "high": 23.02,
-        "low": 22.62,
-        "close": 22.8
+        "open": 22.52,
+        "high": 23.26,
+        "low": 22.5,
+        "close": 23.06
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 58,
+      "rank": 50,
+      "bucket": "仅2026年低位",
+      "code": "02899",
+      "name": "紫金矿业",
+      "target_session": "2026-12-08",
+      "close": 25.64,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 22.3,
+      "reference_low_date": "2026-11-20",
+      "low_age_sessions": 12,
+      "today_low_vs_reference_pct": 11.3,
+      "today_close_vs_reference_pct": 14.98,
+      "prior_3_high": 25.9,
+      "target_ohlc": {
+        "open": 24.98,
+        "high": 25.9,
+        "low": 24.82,
+        "close": 25.64
+      },
+      "previous_year_low": false,
+      "current_year_low": true
+    },
+    {
+      "rank": 51,
       "bucket": "仅2026年低位",
       "code": "06030",
       "name": "中信证券",
-      "target_session": "2026-12-07",
-      "close": 20.14,
+      "target_session": "2026-12-08",
+      "close": 20.48,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1939,26 +1712,26 @@
       ],
       "reference_low": 18.34,
       "reference_low_date": "2026-11-25",
-      "low_age_sessions": 8,
-      "today_low_vs_reference_pct": 8.34,
-      "today_close_vs_reference_pct": 9.81,
-      "prior_3_high": 20.98,
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 9.05,
+      "today_close_vs_reference_pct": 11.67,
+      "prior_3_high": 20.62,
       "target_ohlc": {
-        "open": 19.91,
-        "high": 20.44,
-        "low": 19.87,
-        "close": 20.14
+        "open": 20.0,
+        "high": 20.92,
+        "low": 20.0,
+        "close": 20.48
       },
       "previous_year_low": false,
       "current_year_low": true
     },
     {
-      "rank": 59,
-      "bucket": "仅2026年低位",
-      "code": "02018",
-      "name": "瑞声科技",
-      "target_session": "2026-12-07",
-      "close": 34.02,
+      "rank": 52,
+      "bucket": "仅2025年低位",
+      "code": "00960",
+      "name": "龙湖集团",
+      "target_session": "2026-12-08",
+      "close": 3.785,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -1970,63 +1743,28 @@
       "notes": [
         "今天未触发四类严格结构；仅保持低位观察"
       ],
-      "reference_low": 30.5,
-      "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 9.77,
-      "today_close_vs_reference_pct": 11.54,
-      "prior_3_high": 37.04,
-      "target_ohlc": {
-        "open": 33.78,
-        "high": 34.64,
-        "low": 33.48,
-        "close": 34.02
-      },
-      "previous_year_low": false,
-      "current_year_low": true
-    },
-    {
-      "rank": 60,
-      "bucket": "仅2025年低位",
-      "code": "09896",
-      "name": "名创优品",
-      "target_session": "2026-12-07",
-      "close": 19.42,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": true,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [
-        "2B假跌破收回"
-      ],
-      "notes": [
-        "盘中跌破前20日低价不超过3%，收盘重新站上该价；仍需后续确认"
-      ],
-      "reference_low": 18.68,
-      "reference_low_date": "2026-11-24",
+      "reference_low": 3.205,
+      "reference_low_date": "2026-11-25",
       "low_age_sessions": 9,
-      "today_low_vs_reference_pct": -0.37,
-      "today_close_vs_reference_pct": 3.96,
-      "prior_3_high": 20.24,
+      "today_low_vs_reference_pct": 12.17,
+      "today_close_vs_reference_pct": 18.1,
+      "prior_3_high": 3.885,
       "target_ohlc": {
-        "open": 18.61,
-        "high": 19.49,
-        "low": 18.61,
-        "close": 19.42
+        "open": 3.63,
+        "high": 3.825,
+        "low": 3.595,
+        "close": 3.785
       },
       "previous_year_low": true,
       "current_year_low": false
     },
     {
-      "rank": 61,
+      "rank": 53,
       "bucket": "仅2025年低位",
       "code": "03896",
       "name": "金山云",
-      "target_session": "2026-12-07",
-      "close": 3.57,
+      "target_session": "2026-12-08",
+      "close": 3.665,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -2040,15 +1778,15 @@
       ],
       "reference_low": 2.905,
       "reference_low_date": "2026-11-23",
-      "low_age_sessions": 10,
-      "today_low_vs_reference_pct": 19.45,
-      "today_close_vs_reference_pct": 22.89,
+      "low_age_sessions": 11,
+      "today_low_vs_reference_pct": 22.03,
+      "today_close_vs_reference_pct": 26.16,
       "prior_3_high": 3.845,
       "target_ohlc": {
-        "open": 3.475,
-        "high": 3.68,
-        "low": 3.47,
-        "close": 3.57
+        "open": 3.61,
+        "high": 3.725,
+        "low": 3.545,
+        "close": 3.665
       },
       "previous_year_low": true,
       "current_year_low": false
