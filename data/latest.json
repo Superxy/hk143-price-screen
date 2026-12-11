@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-11 12:22:06 +0800",
+    "generated_at_hkt": "2026-12-11 15:48:09 +0800",
     "target_session_hkt": "2026-12-10",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -12375,7 +12375,7 @@
       "code": "00017",
       "source": "eastmoney",
       "attempt": 1,
-      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "ValueError: OHLC字段缺失: ['date', 'open', 'high', 'low', 'close']"
     },
     {
       "stage": "history_repair",
