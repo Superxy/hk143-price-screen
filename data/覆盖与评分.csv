@@ -16,7 +16,7 @@
 00688,中国海外发展,2026-12-11,11.1,fresh,tencent,-14.22,0,0,False,False,True,True
 01288,农业银行,2026-12-11,6.43,fresh,tencent,12.41,0,1,False,False,True,True
 01378,中国宏桥,2026-12-11,16.81,fresh,tencent,-23.73,0,3,False,True,True,True
-00027,银河娱乐,2026-12-11,32.92,fresh,sina,11.07,0,1,False,False,True,True
+00027,银河娱乐,2026-12-11,32.9,fresh,sina,11.0,0,1,False,False,True,True
 02328,中国财险,2026-12-11,16.83,fresh,tencent,13.33,0,0,False,False,True,True
 09633,农夫山泉,2026-12-11,48.8,fresh,tencent,16.8,1,1,False,False,True,True
 02600,中国铝业,2026-12-11,5.825,fresh,tencent,-27.46,0,4,False,True,True,True
@@ -26,13 +26,13 @@
 06862,海底捞,2026-12-11,9.99,fresh,tencent,-11.67,0,0,False,False,True,True
 02228,晶泰控股,2026-12-11,4.73,fresh,tencent,-33.1,1,1,False,True,True,True
 02319,蒙牛乳业,2026-12-11,22.84,fresh,tencent,42.22,0,0,False,False,True,True
-00003,香港中华煤气,2026-12-11,7.19,fresh,sina,6.99,0,0,False,False,True,True
+00003,香港中华煤气,2026-12-11,7.165,fresh,sina,6.62,0,0,False,False,True,True
 01658,邮储银行,2026-12-11,5.315,fresh,tencent,5.67,0,2,False,False,True,True
 01177,中国生物制药,2026-12-11,6.03,fresh,tencent,36.43,0,0,False,False,True,True
 03328,交通银行,2026-12-11,8.325,fresh,tencent,14.51,0,1,False,False,True,True
 00998,中信银行,2026-12-11,7.875,fresh,tencent,8.17,1,1,False,False,True,True
 01208,五矿资源,2026-12-11,5.955,fresh,tencent,-22.16,0,1,False,True,True,True
-00012,恒基地产,2026-12-11,29.02,fresh,sina,15.62,1,1,False,False,True,True
+00012,恒基地产,2026-12-11,28.88,fresh,sina,15.06,1,1,False,False,True,True
 09660,地平线机器人,2026-12-11,3.275,fresh,tencent,-17.3,0,1,False,False,True,True
 03993,洛阳钼业,2026-12-11,10.62,fresh,tencent,-38.58,0,3,False,True,True,True
 00241,阿里健康,2026-12-11,2.73,fresh,tencent,-16.77,0,0,False,False,True,True
@@ -107,7 +107,7 @@
 00916,龙源电力,2026-12-11,5.17,fresh,tencent,-2.64,0,0,False,False,True,True
 06186,中国飞鹤,2026-12-11,3.13,fresh,tencent,7.93,0,0,False,False,True,True
 00631,三一国际,2026-12-11,6.96,fresh,tencent,-3.6,0,0,False,False,True,True
-00020,商汤,2026-12-11,0.995,fresh,sina,-28.42,0,1,True,True,True,True
+00020,商汤,2026-12-11,1.0,fresh,sina,-28.06,0,1,True,True,True,True
 02727,上海电气,2026-12-11,2.065,fresh,tencent,-43.11,0,0,True,True,True,True
 03933,联邦制药,2026-12-11,6.955,fresh,tencent,-15.7,0,0,False,False,True,True
 00168,青岛啤酒,2026-12-11,43.68,fresh,tencent,-4.46,0,0,False,False,True,True

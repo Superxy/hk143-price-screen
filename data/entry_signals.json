@@ -1,8 +1,8 @@
 {
   "meta": {
     "target_session": "2026-12-11",
-    "generated_at_hkt": "2026-12-12 15:51:06 +0800",
-    "source_report_generated_at_hkt": "2026-12-12 15:50:44 +0800",
+    "generated_at_hkt": "2026-12-12 20:20:48 +0800",
+    "source_report_generated_at_hkt": "2026-12-12 20:20:19 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
     "candidate_count": 44,
@@ -233,39 +233,6 @@
     {
       "rank": 7,
       "bucket": "2025与2026双重低位",
-      "code": "00020",
-      "name": "商汤",
-      "target_session": "2026-12-11",
-      "close": 0.995,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 0.95,
-      "reference_low_date": "2026-12-07",
-      "low_age_sessions": 4,
-      "today_low_vs_reference_pct": 2.11,
-      "today_close_vs_reference_pct": 4.74,
-      "prior_3_high": 1.025,
-      "target_ohlc": {
-        "open": 0.98,
-        "high": 1.0,
-        "low": 0.97,
-        "close": 0.995
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 8,
-      "bucket": "2025与2026双重低位",
       "code": "03931",
       "name": "中创新航",
       "target_session": "2026-12-11",
@@ -299,7 +266,7 @@
       "current_year_low": true
     },
     {
-      "rank": 9,
+      "rank": 8,
       "bucket": "2025与2026双重低位",
       "code": "02498",
       "name": "速腾聚创",
@@ -327,6 +294,39 @@
         "high": 12.93,
         "low": 12.38,
         "close": 12.92
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 9,
+      "bucket": "2025与2026双重低位",
+      "code": "00020",
+      "name": "商汤",
+      "target_session": "2026-12-11",
+      "close": 1.0,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 0.95,
+      "reference_low_date": "2026-12-07",
+      "low_age_sessions": 4,
+      "today_low_vs_reference_pct": 2.11,
+      "today_close_vs_reference_pct": 5.26,
+      "prior_3_high": 1.025,
+      "target_ohlc": {
+        "open": 0.98,
+        "high": 1.005,
+        "low": 0.97,
+        "close": 1.0
       },
       "previous_year_low": true,
       "current_year_low": true
