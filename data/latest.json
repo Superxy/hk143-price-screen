@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-11 20:02:37 +0800",
+    "generated_at_hkt": "2026-12-12 12:08:56 +0800",
     "target_session_hkt": "2026-12-11",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -259,6 +259,43 @@
       "bucket": "2025与2026双重低位"
     },
     {
+      "code": "00020",
+      "name": "商汤",
+      "source_rank": 109,
+      "latest_date": "2026-12-11",
+      "close": 0.995,
+      "data_status": "fresh",
+      "today_source": "sina",
+      "prior_year": 2025,
+      "prior_year_full": true,
+      "current_year_full_from_start": true,
+      "previous_year_range": {
+        "low": 1.24,
+        "high": 2.94,
+        "low_date": "2025-04-09",
+        "position_pct": -14.41,
+        "distance_from_low_pct": -19.76
+      },
+      "current_year_range": {
+        "low": 0.95,
+        "high": 2.8,
+        "low_date": "2026-12-07",
+        "position_pct": 2.43,
+        "distance_from_low_pct": 4.74
+      },
+      "previous_year_low": true,
+      "current_year_low": true,
+      "below_previous_year_low": true,
+      "return_120_sessions_pct": -28.42,
+      "bearish_streak": 0,
+      "falling_close_streak": 1,
+      "suspicious_price_jump": false,
+      "screen_eligible": true,
+      "reasons": [],
+      "rank": 7,
+      "bucket": "2025与2026双重低位"
+    },
+    {
       "code": "03931",
       "name": "中创新航",
       "source_rank": 114,
@@ -292,7 +329,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 7,
+      "rank": 8,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -326,43 +363,6 @@
       "return_120_sessions_pct": -41.8,
       "bearish_streak": 0,
       "falling_close_streak": 0,
-      "suspicious_price_jump": false,
-      "screen_eligible": true,
-      "reasons": [],
-      "rank": 8,
-      "bucket": "2025与2026双重低位"
-    },
-    {
-      "code": "00020",
-      "name": "商汤",
-      "source_rank": 109,
-      "latest_date": "2026-12-11",
-      "close": 1.0,
-      "data_status": "fresh",
-      "today_source": "sina",
-      "prior_year": 2025,
-      "prior_year_full": true,
-      "current_year_full_from_start": true,
-      "previous_year_range": {
-        "low": 1.24,
-        "high": 2.94,
-        "low_date": "2025-04-09",
-        "position_pct": -14.12,
-        "distance_from_low_pct": -19.35
-      },
-      "current_year_range": {
-        "low": 0.95,
-        "high": 2.8,
-        "low_date": "2026-12-07",
-        "position_pct": 2.7,
-        "distance_from_low_pct": 5.26
-      },
-      "previous_year_low": true,
-      "current_year_low": true,
-      "below_previous_year_low": true,
-      "return_120_sessions_pct": -28.06,
-      "bearish_streak": 0,
-      "falling_close_streak": 1,
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
@@ -1893,6 +1893,43 @@
       "bucket": "2025与2026双重低位"
     },
     {
+      "code": "00020",
+      "name": "商汤",
+      "source_rank": 109,
+      "latest_date": "2026-12-11",
+      "close": 0.995,
+      "data_status": "fresh",
+      "today_source": "sina",
+      "prior_year": 2025,
+      "prior_year_full": true,
+      "current_year_full_from_start": true,
+      "previous_year_range": {
+        "low": 1.24,
+        "high": 2.94,
+        "low_date": "2025-04-09",
+        "position_pct": -14.41,
+        "distance_from_low_pct": -19.76
+      },
+      "current_year_range": {
+        "low": 0.95,
+        "high": 2.8,
+        "low_date": "2026-12-07",
+        "position_pct": 2.43,
+        "distance_from_low_pct": 4.74
+      },
+      "previous_year_low": true,
+      "current_year_low": true,
+      "below_previous_year_low": true,
+      "return_120_sessions_pct": -28.42,
+      "bearish_streak": 0,
+      "falling_close_streak": 1,
+      "suspicious_price_jump": false,
+      "screen_eligible": true,
+      "reasons": [],
+      "rank": 7,
+      "bucket": "2025与2026双重低位"
+    },
+    {
       "code": "03931",
       "name": "中创新航",
       "source_rank": 114,
@@ -1926,7 +1963,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 7,
+      "rank": 8,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -1960,43 +1997,6 @@
       "return_120_sessions_pct": -41.8,
       "bearish_streak": 0,
       "falling_close_streak": 0,
-      "suspicious_price_jump": false,
-      "screen_eligible": true,
-      "reasons": [],
-      "rank": 8,
-      "bucket": "2025与2026双重低位"
-    },
-    {
-      "code": "00020",
-      "name": "商汤",
-      "source_rank": 109,
-      "latest_date": "2026-12-11",
-      "close": 1.0,
-      "data_status": "fresh",
-      "today_source": "sina",
-      "prior_year": 2025,
-      "prior_year_full": true,
-      "current_year_full_from_start": true,
-      "previous_year_range": {
-        "low": 1.24,
-        "high": 2.94,
-        "low_date": "2025-04-09",
-        "position_pct": -14.12,
-        "distance_from_low_pct": -19.35
-      },
-      "current_year_range": {
-        "low": 0.95,
-        "high": 2.8,
-        "low_date": "2026-12-07",
-        "position_pct": 2.7,
-        "distance_from_low_pct": 5.26
-      },
-      "previous_year_low": true,
-      "current_year_low": true,
-      "below_previous_year_low": true,
-      "return_120_sessions_pct": -28.06,
-      "bearish_streak": 0,
-      "falling_close_streak": 1,
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
@@ -3523,6 +3523,43 @@
       "bucket": "2025与2026双重低位"
     },
     {
+      "code": "00020",
+      "name": "商汤",
+      "source_rank": 109,
+      "latest_date": "2026-12-11",
+      "close": 0.995,
+      "data_status": "fresh",
+      "today_source": "sina",
+      "prior_year": 2025,
+      "prior_year_full": true,
+      "current_year_full_from_start": true,
+      "previous_year_range": {
+        "low": 1.24,
+        "high": 2.94,
+        "low_date": "2025-04-09",
+        "position_pct": -14.41,
+        "distance_from_low_pct": -19.76
+      },
+      "current_year_range": {
+        "low": 0.95,
+        "high": 2.8,
+        "low_date": "2026-12-07",
+        "position_pct": 2.43,
+        "distance_from_low_pct": 4.74
+      },
+      "previous_year_low": true,
+      "current_year_low": true,
+      "below_previous_year_low": true,
+      "return_120_sessions_pct": -28.42,
+      "bearish_streak": 0,
+      "falling_close_streak": 1,
+      "suspicious_price_jump": false,
+      "screen_eligible": true,
+      "reasons": [],
+      "rank": 7,
+      "bucket": "2025与2026双重低位"
+    },
+    {
       "code": "03931",
       "name": "中创新航",
       "source_rank": 114,
@@ -3556,7 +3593,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 7,
+      "rank": 8,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -3590,43 +3627,6 @@
       "return_120_sessions_pct": -41.8,
       "bearish_streak": 0,
       "falling_close_streak": 0,
-      "suspicious_price_jump": false,
-      "screen_eligible": true,
-      "reasons": [],
-      "rank": 8,
-      "bucket": "2025与2026双重低位"
-    },
-    {
-      "code": "00020",
-      "name": "商汤",
-      "source_rank": 109,
-      "latest_date": "2026-12-11",
-      "close": 1.0,
-      "data_status": "fresh",
-      "today_source": "sina",
-      "prior_year": 2025,
-      "prior_year_full": true,
-      "current_year_full_from_start": true,
-      "previous_year_range": {
-        "low": 1.24,
-        "high": 2.94,
-        "low_date": "2025-04-09",
-        "position_pct": -14.12,
-        "distance_from_low_pct": -19.35
-      },
-      "current_year_range": {
-        "low": 0.95,
-        "high": 2.8,
-        "low_date": "2026-12-07",
-        "position_pct": 2.7,
-        "distance_from_low_pct": 5.26
-      },
-      "previous_year_low": true,
-      "current_year_low": true,
-      "below_previous_year_low": true,
-      "return_120_sessions_pct": -28.06,
-      "bearish_streak": 0,
-      "falling_close_streak": 1,
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
@@ -4561,6 +4561,43 @@
       "bucket": "2025与2026双重低位"
     },
     {
+      "code": "00020",
+      "name": "商汤",
+      "source_rank": 109,
+      "latest_date": "2026-12-11",
+      "close": 0.995,
+      "data_status": "fresh",
+      "today_source": "sina",
+      "prior_year": 2025,
+      "prior_year_full": true,
+      "current_year_full_from_start": true,
+      "previous_year_range": {
+        "low": 1.24,
+        "high": 2.94,
+        "low_date": "2025-04-09",
+        "position_pct": -14.41,
+        "distance_from_low_pct": -19.76
+      },
+      "current_year_range": {
+        "low": 0.95,
+        "high": 2.8,
+        "low_date": "2026-12-07",
+        "position_pct": 2.43,
+        "distance_from_low_pct": 4.74
+      },
+      "previous_year_low": true,
+      "current_year_low": true,
+      "below_previous_year_low": true,
+      "return_120_sessions_pct": -28.42,
+      "bearish_streak": 0,
+      "falling_close_streak": 1,
+      "suspicious_price_jump": false,
+      "screen_eligible": true,
+      "reasons": [],
+      "rank": 7,
+      "bucket": "2025与2026双重低位"
+    },
+    {
       "code": "03931",
       "name": "中创新航",
       "source_rank": 114,
@@ -4594,7 +4631,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 7,
+      "rank": 8,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -4628,43 +4665,6 @@
       "return_120_sessions_pct": -41.8,
       "bearish_streak": 0,
       "falling_close_streak": 0,
-      "suspicious_price_jump": false,
-      "screen_eligible": true,
-      "reasons": [],
-      "rank": 8,
-      "bucket": "2025与2026双重低位"
-    },
-    {
-      "code": "00020",
-      "name": "商汤",
-      "source_rank": 109,
-      "latest_date": "2026-12-11",
-      "close": 1.0,
-      "data_status": "fresh",
-      "today_source": "sina",
-      "prior_year": 2025,
-      "prior_year_full": true,
-      "current_year_full_from_start": true,
-      "previous_year_range": {
-        "low": 1.24,
-        "high": 2.94,
-        "low_date": "2025-04-09",
-        "position_pct": -14.12,
-        "distance_from_low_pct": -19.35
-      },
-      "current_year_range": {
-        "low": 0.95,
-        "high": 2.8,
-        "low_date": "2026-12-07",
-        "position_pct": 2.7,
-        "distance_from_low_pct": 5.26
-      },
-      "previous_year_low": true,
-      "current_year_low": true,
-      "below_previous_year_low": true,
-      "return_120_sessions_pct": -28.06,
-      "bearish_streak": 0,
-      "falling_close_streak": 1,
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
@@ -6526,7 +6526,7 @@
       "name": "银河娱乐",
       "source_rank": 18,
       "latest_date": "2026-12-11",
-      "close": 32.9,
+      "close": 33.12,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -6536,20 +6536,20 @@
         "low": 24.3,
         "high": 43.9,
         "low_date": "2025-04-09",
-        "position_pct": 43.88,
-        "distance_from_low_pct": 35.39
+        "position_pct": 45.0,
+        "distance_from_low_pct": 36.3
       },
       "current_year_range": {
         "low": 28.68,
         "high": 44.22,
         "low_date": "2026-06-26",
-        "position_pct": 27.16,
-        "distance_from_low_pct": 14.71
+        "position_pct": 28.57,
+        "distance_from_low_pct": 15.48
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 11.0,
+      "return_120_sessions_pct": 11.74,
       "bearish_streak": 0,
       "falling_close_streak": 1,
       "suspicious_price_jump": false,
@@ -6896,7 +6896,7 @@
       "name": "香港中华煤气",
       "source_rank": 28,
       "latest_date": "2026-12-11",
-      "close": 7.165,
+      "close": 7.17,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -6906,20 +6906,20 @@
         "low": 5.85,
         "high": 7.65,
         "low_date": "2025-01-13",
-        "position_pct": 73.06,
-        "distance_from_low_pct": 22.48
+        "position_pct": 73.33,
+        "distance_from_low_pct": 22.56
       },
       "current_year_range": {
         "low": 6.4,
         "high": 7.76,
         "low_date": "2026-07-02",
-        "position_pct": 56.25,
-        "distance_from_low_pct": 11.95
+        "position_pct": 56.62,
+        "distance_from_low_pct": 12.03
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 6.62,
+      "return_120_sessions_pct": 6.7,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -7118,7 +7118,7 @@
       "name": "恒基地产",
       "source_rank": 34,
       "latest_date": "2026-12-11",
-      "close": 28.88,
+      "close": 29.14,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -7128,20 +7128,20 @@
         "low": 19.6,
         "high": 30.96,
         "low_date": "2025-04-09",
-        "position_pct": 81.69,
-        "distance_from_low_pct": 47.35
+        "position_pct": 83.98,
+        "distance_from_low_pct": 48.67
       },
       "current_year_range": {
         "low": 24.58,
         "high": 35.66,
         "low_date": "2026-07-02",
-        "position_pct": 38.81,
-        "distance_from_low_pct": 17.49
+        "position_pct": 41.16,
+        "distance_from_low_pct": 18.55
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 15.06,
+      "return_120_sessions_pct": 16.1,
       "bearish_streak": 1,
       "falling_close_streak": 1,
       "suspicious_price_jump": false,
@@ -9894,7 +9894,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-11",
-      "close": 1.0,
+      "close": 0.995,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -9904,26 +9904,26 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.12,
-        "distance_from_low_pct": -19.35
+        "position_pct": -14.41,
+        "distance_from_low_pct": -19.76
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.7,
-        "distance_from_low_pct": 5.26
+        "position_pct": 2.43,
+        "distance_from_low_pct": 4.74
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -28.06,
+      "return_120_sessions_pct": -28.42,
       "bearish_streak": 0,
       "falling_close_streak": 1,
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 9,
+      "rank": 7,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -10108,7 +10108,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 7,
+      "rank": 8,
       "bucket": "2025与2026双重低位"
     },
     {
@@ -11000,7 +11000,7 @@
       "name": "新世界发展",
       "source_rank": 139,
       "latest_date": "2026-12-11",
-      "close": 2.5,
+      "close": 2.51,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -11010,20 +11010,20 @@
         "low": 4.01,
         "high": 8.71,
         "low_date": "2025-01-22",
-        "position_pct": -32.13,
-        "distance_from_low_pct": -37.66
+        "position_pct": -31.91,
+        "distance_from_low_pct": -37.41
       },
       "current_year_range": {
         "low": 1.7,
         "high": 12.45,
         "low_date": "2026-11-26",
-        "position_pct": 7.44,
-        "distance_from_low_pct": 47.06
+        "position_pct": 7.53,
+        "distance_from_low_pct": 47.65
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -63.77,
+      "return_120_sessions_pct": -63.62,
       "bearish_streak": 1,
       "falling_close_streak": 1,
       "suspicious_price_jump": true,
@@ -11141,7 +11141,7 @@
       "suspicious_price_jump": false,
       "screen_eligible": true,
       "reasons": [],
-      "rank": 8,
+      "rank": 9,
       "bucket": "2025与2026双重低位"
     },
     {
