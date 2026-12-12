@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-12 12:08:56 +0800",
+    "generated_at_hkt": "2026-12-12 15:50:44 +0800",
     "target_session_hkt": "2026-12-11",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -6526,7 +6526,7 @@
       "name": "银河娱乐",
       "source_rank": 18,
       "latest_date": "2026-12-11",
-      "close": 33.12,
+      "close": 32.92,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -6536,20 +6536,20 @@
         "low": 24.3,
         "high": 43.9,
         "low_date": "2025-04-09",
-        "position_pct": 45.0,
-        "distance_from_low_pct": 36.3
+        "position_pct": 43.98,
+        "distance_from_low_pct": 35.47
       },
       "current_year_range": {
         "low": 28.68,
         "high": 44.22,
         "low_date": "2026-06-26",
-        "position_pct": 28.57,
-        "distance_from_low_pct": 15.48
+        "position_pct": 27.28,
+        "distance_from_low_pct": 14.78
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 11.74,
+      "return_120_sessions_pct": 11.07,
       "bearish_streak": 0,
       "falling_close_streak": 1,
       "suspicious_price_jump": false,
@@ -6896,7 +6896,7 @@
       "name": "香港中华煤气",
       "source_rank": 28,
       "latest_date": "2026-12-11",
-      "close": 7.17,
+      "close": 7.19,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -6906,20 +6906,20 @@
         "low": 5.85,
         "high": 7.65,
         "low_date": "2025-01-13",
-        "position_pct": 73.33,
-        "distance_from_low_pct": 22.56
+        "position_pct": 74.44,
+        "distance_from_low_pct": 22.91
       },
       "current_year_range": {
         "low": 6.4,
         "high": 7.76,
         "low_date": "2026-07-02",
-        "position_pct": 56.62,
-        "distance_from_low_pct": 12.03
+        "position_pct": 58.09,
+        "distance_from_low_pct": 12.34
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 6.7,
+      "return_120_sessions_pct": 6.99,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -7118,7 +7118,7 @@
       "name": "恒基地产",
       "source_rank": 34,
       "latest_date": "2026-12-11",
-      "close": 29.14,
+      "close": 29.02,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -7128,20 +7128,20 @@
         "low": 19.6,
         "high": 30.96,
         "low_date": "2025-04-09",
-        "position_pct": 83.98,
-        "distance_from_low_pct": 48.67
+        "position_pct": 82.92,
+        "distance_from_low_pct": 48.06
       },
       "current_year_range": {
         "low": 24.58,
         "high": 35.66,
         "low_date": "2026-07-02",
-        "position_pct": 41.16,
-        "distance_from_low_pct": 18.55
+        "position_pct": 40.07,
+        "distance_from_low_pct": 18.06
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 16.1,
+      "return_120_sessions_pct": 15.62,
       "bearish_streak": 1,
       "falling_close_streak": 1,
       "suspicious_price_jump": false,
@@ -11000,7 +11000,7 @@
       "name": "新世界发展",
       "source_rank": 139,
       "latest_date": "2026-12-11",
-      "close": 2.51,
+      "close": 2.5,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -11010,20 +11010,20 @@
         "low": 4.01,
         "high": 8.71,
         "low_date": "2025-01-22",
-        "position_pct": -31.91,
-        "distance_from_low_pct": -37.41
+        "position_pct": -32.13,
+        "distance_from_low_pct": -37.66
       },
       "current_year_range": {
         "low": 1.7,
         "high": 12.45,
         "low_date": "2026-11-26",
-        "position_pct": 7.53,
-        "distance_from_low_pct": 47.65
+        "position_pct": 7.44,
+        "distance_from_low_pct": 47.06
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -63.62,
+      "return_120_sessions_pct": -63.77,
       "bearish_streak": 1,
       "falling_close_streak": 1,
       "suspicious_price_jump": true,
