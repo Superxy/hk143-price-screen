@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-18 01:12:15 +0800",
+    "generated_at_hkt": "2026-12-18 03:56:46 +0800",
     "target_session_hkt": "2026-12-17",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -9,7 +9,7 @@
     "fresh_count": 143,
     "stale_count": 0,
     "missing_count": 0,
-    "download_failures": 10,
+    "download_failures": 7,
     "today_source_counts": {
       "sina": 5,
       "eastmoney": 0,
@@ -18,16 +18,9 @@
     "today_unresolved_codes": [
       "02607"
     ],
-    "history_gap_stocks": 2,
-    "history_gap_count": 2,
+    "history_gap_stocks": 1,
+    "history_gap_count": 1,
     "history_repairs": [
-      {
-        "code": "02607",
-        "name": "上海医药",
-        "initial_gap_count": 1,
-        "remaining_gap_count": 0,
-        "source": "tencent"
-      },
       {
         "code": "00017",
         "name": "新世界发展",
@@ -10161,27 +10154,6 @@
     },
     {
       "stage": "today_source",
-      "source": "eastmoney",
-      "attempt": 1,
-      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02607",
-      "source": "sina",
-      "attempt": 1,
-      "error": "ValueError: sina returned none of the required gap dates"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02607",
-      "source": "sina",
-      "attempt": 2,
-      "error": "ValueError: sina returned none of the required gap dates"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02607",
       "source": "eastmoney",
       "attempt": 1,
       "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
