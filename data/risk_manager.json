@@ -1,16 +1,16 @@
 {
   "meta": {
-    "target_session": "2026-12-16",
-    "generated_at_hkt": "2026-12-17 11:16:01 +0800",
+    "target_session": "2026-12-17",
+    "generated_at_hkt": "2026-12-18 01:12:42 +0800",
     "source_fresh_count": 143,
     "source_total": 143,
-    "source_candidate_count": 34,
-    "signal_candidates": 0,
-    "evaluated_count": 0,
+    "source_candidate_count": 36,
+    "signal_candidates": 2,
+    "evaluated_count": 2,
     "invalid_count": 0,
     "status_counts": {
-      "scenario_pass": 0,
-      "rr_below_threshold": 0,
+      "scenario_pass": 1,
+      "rr_below_threshold": 1,
       "no_upside_resistance": 0,
       "over_8pct": 0,
       "data_not_verified": 0
@@ -22,5 +22,68 @@
     "rule_version": "conditional_risk_2b_retest_v1",
     "notice": "No future prices, no order, no guaranteed loss cap; fees/slippage not included"
   },
-  "assessments": []
+  "assessments": [
+    {
+      "rank": 11,
+      "bucket": "2025与2026双重低位",
+      "code": "01928",
+      "name": "金沙中国",
+      "target_session": "2026-12-17",
+      "signal_type": "2B假跌破",
+      "close": 9.62,
+      "entry_reference": 9.70437,
+      "structure_invalidation": 9.45748,
+      "loss_pct_to_stop": 2.54,
+      "risk_within_8pct": true,
+      "historical_resistance": 10.34,
+      "historical_resistance_date_window": [
+        "2026-12-07",
+        "2026-12-16"
+      ],
+      "reward_pct_to_resistance": 6.55,
+      "reward_risk_to_resistance": 2.57,
+      "hypothetical_2r_target": 10.19816,
+      "hypothetical_3r_target": 10.44506,
+      "risk_status": "scenario_pass",
+      "reference_low": 9.6,
+      "reference_low_date": "2026-12-04",
+      "notes": [
+        "已满足8%价格风险上限，历史阻力空间≥2R；仅供研究",
+        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
+        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
+      ],
+      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
+    },
+    {
+      "rank": 12,
+      "bucket": "2025与2026双重低位",
+      "code": "00152",
+      "name": "深圳国际",
+      "target_session": "2026-12-17",
+      "signal_type": "2B假跌破",
+      "close": 3.965,
+      "entry_reference": 4.008,
+      "structure_invalidation": 3.85562,
+      "loss_pct_to_stop": 3.8,
+      "risk_within_8pct": true,
+      "historical_resistance": 4.12,
+      "historical_resistance_date_window": [
+        "2026-12-10",
+        "2026-12-16"
+      ],
+      "reward_pct_to_resistance": 2.79,
+      "reward_risk_to_resistance": 0.74,
+      "hypothetical_2r_target": 4.31275,
+      "hypothetical_3r_target": 4.46513,
+      "risk_status": "rr_below_threshold",
+      "reference_low": 3.885,
+      "reference_low_date": "2026-12-09",
+      "notes": [
+        "已满足8%价格风险上限，但至历史反弹高点空间不足2R",
+        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
+        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
+      ],
+      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
+    }
+  ]
 }
