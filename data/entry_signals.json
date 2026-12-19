@@ -1,8 +1,8 @@
 {
   "meta": {
     "target_session": "2026-12-18",
-    "generated_at_hkt": "2026-12-19 04:01:07 +0800",
-    "source_report_generated_at_hkt": "2026-12-19 04:00:45 +0800",
+    "generated_at_hkt": "2026-12-19 10:09:22 +0800",
+    "source_report_generated_at_hkt": "2026-12-19 10:09:02 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
     "candidate_count": 33,
@@ -361,39 +361,6 @@
     {
       "rank": 11,
       "bucket": "2025与2026双重低位",
-      "code": "00020",
-      "name": "商汤",
-      "target_session": "2026-12-18",
-      "close": 0.97,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 0.95,
-      "reference_low_date": "2026-12-07",
-      "low_age_sessions": 9,
-      "today_low_vs_reference_pct": 1.58,
-      "today_close_vs_reference_pct": 2.11,
-      "prior_3_high": 1.03,
-      "target_ohlc": {
-        "open": 1.005,
-        "high": 1.015,
-        "low": 0.965,
-        "close": 0.97
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 12,
-      "bucket": "2025与2026双重低位",
       "code": "01128",
       "name": "永利澳门",
       "target_session": "2026-12-18",
@@ -427,7 +394,7 @@
       "current_year_low": true
     },
     {
-      "rank": 13,
+      "rank": 12,
       "bucket": "2025与2026双重低位",
       "code": "01928",
       "name": "金沙中国",
@@ -455,6 +422,39 @@
         "high": 9.79,
         "low": 9.59,
         "close": 9.695
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 13,
+      "bucket": "2025与2026双重低位",
+      "code": "00020",
+      "name": "商汤",
+      "target_session": "2026-12-18",
+      "close": 0.995,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 0.95,
+      "reference_low_date": "2026-12-07",
+      "low_age_sessions": 9,
+      "today_low_vs_reference_pct": 4.21,
+      "today_close_vs_reference_pct": 4.74,
+      "prior_3_high": 1.03,
+      "target_ohlc": {
+        "open": 1.005,
+        "high": 1.015,
+        "low": 0.99,
+        "close": 0.995
       },
       "previous_year_low": true,
       "current_year_low": true
