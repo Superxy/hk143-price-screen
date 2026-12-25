@@ -107,6 +107,7 @@ def normalize_hk_code(value) -> str:
 # These dates are intentionally absent from OHLC CSVs and must not be treated
 # as historical data gaps or filled with synthetic bars.
 KNOWN_SUSPENSION_DATES = {
+    "00017": {"2026-11-13"},  # HKEX trading halt; confirmed no tradable OHLC bar
     "03908": {
         "2025-11-20", "2025-11-21", "2025-11-24", "2025-11-25",
         "2025-11-26", "2025-11-27", "2025-11-28", "2025-12-01",
