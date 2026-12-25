@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-26 01:41:22 +0800",
+    "generated_at_hkt": "2026-12-26 04:50:54 +0800",
     "target_session_hkt": "2026-12-24",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -9,7 +9,7 @@
     "fresh_count": 143,
     "stale_count": 0,
     "missing_count": 0,
-    "download_failures": 2,
+    "download_failures": 1,
     "today_source_counts": {
       "sina": 5,
       "eastmoney": 0,
@@ -9584,12 +9584,6 @@
     }
   ],
   "errors": [
-    {
-      "stage": "today_source",
-      "source": "sina",
-      "attempt": 1,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
     {
       "stage": "today_source",
       "source": "eastmoney",
