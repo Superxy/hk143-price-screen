@@ -144,3 +144,29 @@ def test_report_contains_all_three_buckets(tmp_path):
     assert '仅2025年低位' in markdown
     assert '| 1 | 01810 小米集团 |' in markdown
     assert '前20' not in markdown
+
+
+def test_session_status_tables_distinguish_closed_suspended_and_missing(tmp_path):
+    # 00017 was confirmed suspended on 2026-11-13; weekends are exchange-closed.
+    code = "00017"
+    hist = pd.DataFrame([
+        {"date": "2026-11-12", "open": 1.0, "high": 1.1, "low": 0.9,
+         "close": 1.0, "volume": 100, "amount": 100},
+        {"date": "2026-11-16", "open": 1.0, "high": 1.1, "low": 0.9,
+         "close": 1.0, "volume": 100, "amount": 100},
+    ])
+    m.save_history(tmp_path, code, pd.DataFrame(columns=m.FIELDS), hist, date(2026, 11, 16))
+    meta = m.write_session_status_tables(
+        tmp_path, [{"code": code, "name": "新世界发展"}], date(2026, 11, 16), CAL
+    )
+    status = pd.read_csv(tmp_path / "data/stock_session_status.csv", dtype={"date": str, "code": str})
+    lookup = {(r.date, r.status) for r in status.itertuples()}
+    assert ("2026-11-12", "NORMAL") in lookup
+    assert ("2026-11-13", "SUSPENDED") in lookup
+    assert ("2026-11-16", "NORMAL") in lookup
+    market = pd.read_csv(tmp_path / "data/market_calendar.csv", dtype={"date": str})
+    market_lookup = dict(zip(market["date"], market["status"]))
+    assert market_lookup["2026-11-14"] == "MARKET_CLOSED"
+    assert meta["stock_status_file"] == "data/stock_session_status.csv"
+    assert meta["stock_session_status_counts"]["SUSPENDED"] == 1
+    assert meta["stock_session_status_counts"]["DATA_MISSING"] == 0
