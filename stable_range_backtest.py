@@ -128,7 +128,7 @@ def main():
     (OUT/"latest.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     pd.DataFrame(top).to_csv(OUT/"current_setups.csv",index=False,encoding="utf-8-sig")
     pd.DataFrame(coverage).to_csv(OUT/"coverage.csv",index=False,encoding="utf-8-sig")
-    headers=["周期","周波动率","本周最低价","买入区上沿","本周最高价","卖出区下沿","类型"]
+    headers=["周期（股票代码/名称）","周波动率","本周最低价","买入区上沿","本周最高价","卖出区下沿","类型"]
     lines=["# HK143 稳定区间波段筛选 V1.1","",
       f"- 本周：{report['meta']['current_week']}（以数据目标日为截止）",
       f"- 上周：{report['meta']['previous_week']}",
@@ -137,7 +137,7 @@ def main():
       "- A/B类型依据本周与上周高低点比较；不足条件标记为都不满足。","",
       "|"+ "|".join(headers)+"|","|"+"|".join(["---"]*7)+"|"]
     for r in top:
-        lines.append("|"+ "|".join([r["week"],f'{r["week_volatility_pct"]:.2f}%',f'{r["this_week_low"]:.3f}',f'{r["buy_zone_upper"]:.3f}',f'{r["this_week_high"]:.3f}',f'{r["sell_zone_lower"]:.3f}',r["type"]])+"|")
+        lines.append("|"+ "|".join([f'{r["week"]}｜{r["name"]}（{r["code"]}）',f'{r["week_volatility_pct"]:.2f}%',f'{r["this_week_low"]:.3f}',f'{r["buy_zone_upper"]:.3f}',f'{r["this_week_high"]:.3f}',f'{r["sell_zone_lower"]:.3f}',r["type"]])+"|")
     lines += ["","## 类型判定说明","",
       "- A类：两周波动率均4%—8%；两周高点差≤1.5%；两周低点差≤1.5%。",
       "- B类：两周波动率均4%—8%；两周高点差≤1.5%；本周低点较上周抬高0.5%—3%。",
