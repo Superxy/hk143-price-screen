@@ -158,3 +158,5 @@ def main():
     print((OUT/"latest.md").read_text(encoding="utf-8"))
 
 if __name__=="__main__":main()
+
+# Manual execution trigger: rerun the current V1.3 scan without changing strategy logic.
