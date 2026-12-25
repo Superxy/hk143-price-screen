@@ -1,0 +1,31 @@
+name: Verify New World Development 00017 historical gap with Tencent
+
+on:
+  push:
+    paths:
+      - "repair_new_world_tencent.py"
+      - "cloud_run.py"
+      - ".github/workflows/repair_new_world_tencent.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hk143-repair-00017
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify Tencent daily K-line and 00017 coverage
+        run: python repair_new_world_tencent.py
