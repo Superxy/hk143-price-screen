@@ -6,6 +6,8 @@ on:
       - '.github/workflows/update.yml'
       - 'cloud_run.py'
       - 'daily_pipeline.py'
+      - 'tests/test_cloud_run.py'
+      - 'tests/test_daily_pipeline.py'
   schedule:
     # Main 19:17 HKT; recovery 23:37 HKT and 07:17 HKT (Tue-Sat).
     - cron: '17 11 * * 1-5'
