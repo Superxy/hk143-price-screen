@@ -1,5 +1,9 @@
 name: HK143 stable-range swing strategy
 on:
+  push:
+    paths:
+      - 'stable_range_backtest.py'
+      - '.github/workflows/stable_range.yml'
   workflow_dispatch:
     inputs:
       asof:
