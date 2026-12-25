@@ -20,6 +20,7 @@ def validate(root, target):
     require(m["target_session_hkt"] == s["meta"]["target_session"] == r["meta"]["target_session"] == target, "target session mismatch")
     require(m["total"] == m["fresh_count"] == len(l["stocks"]) == 143, "incomplete universe")
     require(m["stale_count"] == m["missing_count"] == 0, "stale/missing prices")
+    require(m["history_gap_stocks"] == 0 and m["history_gap_count"] == 0, "historical data gaps remain after full-universe audit")
     require(len({x["code"] for x in l["stocks"]}) == 143, "duplicate universe")
     require(all(x["latest_date"] == target and x["data_status"] == "fresh" for x in l["stocks"]), "stock date mismatch")
     c = l["ranked_candidates"]
