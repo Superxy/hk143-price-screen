@@ -11,7 +11,7 @@ class GateTests(unittest.TestCase):
         (self.root / "data/ths/history").mkdir(parents=True)
         self.target = "2026-12-02"
         c = [{"code": "00762", "rank": 1, "screen_eligible": True, "latest_date": self.target}]
-        self.l = {"meta": {"target_session_hkt": self.target, "total":143,"fresh_count":143,"stale_count":0,"missing_count":0,"candidate_count":1},
+        self.l = {"meta": {"target_session_hkt": self.target, "total":143,"fresh_count":143,"stale_count":0,"missing_count":0,"history_gap_stocks":0,"history_gap_count":0,"candidate_count":1},
                   "stocks":[{"code":str(i).zfill(5),"latest_date":self.target,"data_status":"fresh"} for i in range(1,144)],
                   "ranked_candidates":c,"double_low_candidates":c,"current_year_only_candidates":[],"previous_year_only_candidates":[]}
         self.s = {"meta":{"target_session":self.target,"candidate_count":1,"analyzed_count":1,"insufficient_count":0},
