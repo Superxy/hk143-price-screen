@@ -21,7 +21,7 @@ class GateTests(unittest.TestCase):
         for p in ["data/ths/blockstockV3.xml","data/ths/history/"+self.target+"_blockstockV3.xml"]:
             (self.root/p).write_text(xml)
         (self.root/"data/market_calendar.csv").write_text(
-            "date,status\\n2026-12-01,MARKET_CLOSED\\n2026-12-02,TRADING_SESSION\\n",
+            "date,status\n2026-12-01,MARKET_CLOSED\n2026-12-02,TRADING_SESSION\n",
             encoding="utf-8"
         )
         status_lines = ["date,code,name,status,reason"]
@@ -30,7 +30,7 @@ class GateTests(unittest.TestCase):
             for stock in self.l["stocks"]
         )
         (self.root/"data/stock_session_status.csv").write_text(
-            "\\n".join(status_lines) + "\\n", encoding="utf-8"
+            "\n".join(status_lines) + "\n", encoding="utf-8"
         )
     def tearDown(self):
         self.tmp.cleanup()
