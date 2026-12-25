@@ -14,7 +14,7 @@ on:
         required: false
         type: string
   schedule:
-    - cron: "30 14 * * 5"
+    - cron: "45 13 * * 5"  # 21:45 Asia/Shanghai; publish report before 22:00 briefing
 permissions:
   contents: write
 concurrency:
