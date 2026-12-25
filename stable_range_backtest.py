@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""HK143 stable-range swing strategy research. No orders are placed."""
+"""HK143 stable-range swing strategy research. No orders are placed.
+V1 rerun trigger: 2026-12-25 latest weekly scan."""
 from __future__ import annotations
 import argparse, json, math
 from pathlib import Path
