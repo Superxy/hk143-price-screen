@@ -768,6 +768,30 @@ def run(root: Path, stocks, asof: date, calendar, *, attempts: int, delay: float
                                       today_source=today_source_used.get(code, "")))
             print(f"[HISTORY {i}/{len(stocks)}] {code} repaired_by={repair_source or 'NONE'} remaining={len(remaining)}", flush=True)
 
+    # Final full-universe audit AFTER all repair attempts. Report remaining gaps,
+    # not the number of gaps observed before repair.
+    final_gap_details = []
+    for stock in stocks:
+        final_history = read_history(root, stock["code"], asof)
+        final_gaps = find_history_gaps(final_history, asof, calendar, stock["code"])
+        if final_gaps:
+            final_gap_details.append({
+                "code": stock["code"], "name": stock["name"],
+                "remaining_gap_count": len(final_gaps),
+                "missing_dates": final_gaps,
+            })
+    history_gap_stocks = len(final_gap_details)
+    history_gap_count = sum(item["remaining_gap_count"] for item in final_gap_details)
+    final_by_code = {item["code"]: item for item in final_gap_details}
+    for repair in history_repairs:
+        remaining_item = final_by_code.get(repair["code"])
+        repair["remaining_gap_count"] = remaining_item["remaining_gap_count"] if remaining_item else 0
+        repair["remaining_dates"] = remaining_item["missing_dates"] if remaining_item else []
+    if final_gap_details:
+        print(f"[FINAL HISTORY AUDIT] unresolved_stocks={history_gap_stocks} gaps={history_gap_count} details={final_gap_details}", flush=True)
+    else:
+        print(f"[FINAL HISTORY AUDIT] PASS stocks={len(stocks)} unresolved_stocks=0 gaps=0", flush=True)
+
     both, current_only, previous_only, ranked = prioritize(results)
     fresh = sum(r["data_status"] == "fresh" for r in results)
     stale = sum(r["data_status"] == "stale" for r in results)
