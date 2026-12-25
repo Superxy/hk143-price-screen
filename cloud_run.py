@@ -131,6 +131,58 @@ def expected_stock_sessions(calendar, start: date | None, end: date | None, code
     }
 
 
+def write_session_status_tables(root: Path, stocks, asof: date, calendar):
+    """Write exchange calendar and per-stock session status without synthetic OHLC bars."""
+    data_dir = root / "data"
+    first = date(START_YEAR, 1, 1)
+    all_days = pd.date_range(first, asof, freq="D")
+    sessions = {
+        d.date().isoformat()
+        for d in calendar.sessions_in_range(pd.Timestamp(first), pd.Timestamp(asof))
+    }
+    market_rows = [
+        {"date": day.date().isoformat(),
+         "status": "TRADING_SESSION" if day.date().isoformat() in sessions else "MARKET_CLOSED"}
+        for day in all_days
+    ]
+    atomic_csv(pd.DataFrame(market_rows, columns=["date", "status"]),
+               data_dir / "market_calendar.csv")
+
+    stock_rows = []
+    for stock in stocks:
+        code = normalize_hk_code(stock["code"])
+        history = read_history(root, code, asof)
+        existing = set(history["date"].astype(str)) if not history.empty else set()
+        suspensions = KNOWN_SUSPENSION_DATES.get(code, set())
+        for session in sorted(sessions):
+            if session in existing:
+                status = "NORMAL"
+                reason = "OHLCV record exists"
+            elif session in suspensions:
+                status = "SUSPENDED"
+                reason = "confirmed suspension date; no synthetic bar"
+            else:
+                status = "DATA_MISSING"
+                reason = "expected trading session without OHLCV; repair required"
+            stock_rows.append({
+                "date": session, "code": code, "name": stock["name"],
+                "status": status, "reason": reason,
+            })
+    status_frame = pd.DataFrame(
+        stock_rows, columns=["date", "code", "name", "status", "reason"]
+    )
+    atomic_csv(status_frame, data_dir / "stock_session_status.csv")
+    counts = status_frame["status"].value_counts().to_dict() if not status_frame.empty else {}
+    return {
+        "market_calendar_file": "data/market_calendar.csv",
+        "stock_status_file": "data/stock_session_status.csv",
+        "stock_session_status_counts": {
+            key: int(counts.get(key, 0))
+            for key in ("NORMAL", "SUSPENDED", "DATA_MISSING")
+        },
+    }
+
+
 def call_with_timeout(func, timeout: float, label: str):
     box = {}
 
@@ -792,6 +844,8 @@ def run(root: Path, stocks, asof: date, calendar, *, attempts: int, delay: float
     else:
         print(f"[FINAL HISTORY AUDIT] PASS stocks={len(stocks)} unresolved_stocks=0 gaps=0", flush=True)
 
+    status_table_meta = write_session_status_tables(root, stocks, asof, calendar)
+
     both, current_only, previous_only, ranked = prioritize(results)
     fresh = sum(r["data_status"] == "fresh" for r in results)
     stale = sum(r["data_status"] == "stale" for r in results)
@@ -808,6 +862,7 @@ def run(root: Path, stocks, asof: date, calendar, *, attempts: int, delay: float
         "history_gap_stocks": history_gap_stocks,
         "history_gap_count": history_gap_count,
         "history_repairs": history_repairs,
+        **status_table_meta,
         "status": "complete_date_coverage" if fresh == len(stocks) else ("partial" if fresh else "unavailable"),
         "candidate_count": len(ranked),
         "double_low_count": len(both),
