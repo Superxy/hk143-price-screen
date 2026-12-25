@@ -1,8 +1,8 @@
 {
   "meta": {
     "target_session": "2026-12-24",
-    "generated_at_hkt": "2026-12-25 11:05:37 +0800",
-    "source_report_generated_at_hkt": "2026-12-25 11:05:14 +0800",
+    "generated_at_hkt": "2026-12-25 21:03:52 +0800",
+    "source_report_generated_at_hkt": "2026-12-25 21:03:25 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
     "candidate_count": 33,
@@ -230,7 +230,7 @@
       "code": "00020",
       "name": "商汤",
       "target_session": "2026-12-24",
-      "close": 1.0,
+      "close": 0.995,
       "analysis_status": "analyzed",
       "signals": {
         "two_b": false,
@@ -246,13 +246,13 @@
       "reference_low_date": "2026-12-07",
       "low_age_sessions": 13,
       "today_low_vs_reference_pct": 3.68,
-      "today_close_vs_reference_pct": 5.26,
+      "today_close_vs_reference_pct": 4.74,
       "prior_3_high": 1.035,
       "target_ohlc": {
         "open": 0.99,
-        "high": 1.0,
+        "high": 1.005,
         "low": 0.985,
-        "close": 1.0
+        "close": 0.995
       },
       "previous_year_low": true,
       "current_year_low": true
