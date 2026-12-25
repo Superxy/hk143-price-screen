@@ -1,0 +1,47 @@
+name: HK143 stable-range swing strategy
+on:
+  workflow_dispatch:
+    inputs:
+      asof:
+        description: "Optional target date YYYY-MM-DD; blank uses latest.json target session"
+        required: false
+        type: string
+  schedule:
+    - cron: "30 14 * * 5"
+permissions:
+  contents: write
+concurrency:
+  group: hk143-stable-range
+  cancel-in-progress: false
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run A/B stable-range scan and 3m/6m backtests
+        env:
+          ASOF: \${{ inputs.asof }}
+        run: |
+          if [ -n "$ASOF" ]; then
+            python stable_range_backtest.py --asof "$ASOF"
+          else
+            python stable_range_backtest.py
+          fi
+      - name: Publish stable-range reports
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/stable_range/
+          if git diff --cached --quiet; then
+            echo "No report changes"
+          else
+            git commit -m "Publish HK143 stable-range swing backtest"
+            git push
+          fi
