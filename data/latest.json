@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-25 04:50:15 +0800",
+    "generated_at_hkt": "2026-12-25 11:05:14 +0800",
     "target_session_hkt": "2026-12-24",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -263,7 +263,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-24",
-      "close": 0.995,
+      "close": 1.0,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -273,20 +273,20 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.41,
-        "distance_from_low_pct": -19.76
+        "position_pct": -14.12,
+        "distance_from_low_pct": -19.35
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.43,
-        "distance_from_low_pct": 4.74
+        "position_pct": 2.7,
+        "distance_from_low_pct": 5.26
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -20.4,
+      "return_120_sessions_pct": -20.0,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -1490,7 +1490,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-24",
-      "close": 0.995,
+      "close": 1.0,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -1500,20 +1500,20 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.41,
-        "distance_from_low_pct": -19.76
+        "position_pct": -14.12,
+        "distance_from_low_pct": -19.35
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.43,
-        "distance_from_low_pct": 4.74
+        "position_pct": 2.7,
+        "distance_from_low_pct": 5.26
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -20.4,
+      "return_120_sessions_pct": -20.0,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -2713,7 +2713,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-24",
-      "close": 0.995,
+      "close": 1.0,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -2723,20 +2723,20 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.41,
-        "distance_from_low_pct": -19.76
+        "position_pct": -14.12,
+        "distance_from_low_pct": -19.35
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.43,
-        "distance_from_low_pct": 4.74
+        "position_pct": 2.7,
+        "distance_from_low_pct": 5.26
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -20.4,
+      "return_120_sessions_pct": -20.0,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -3603,7 +3603,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-24",
-      "close": 0.995,
+      "close": 1.0,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -3613,20 +3613,20 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.41,
-        "distance_from_low_pct": -19.76
+        "position_pct": -14.12,
+        "distance_from_low_pct": -19.35
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.43,
-        "distance_from_low_pct": 4.74
+        "position_pct": 2.7,
+        "distance_from_low_pct": 5.26
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -20.4,
+      "return_120_sessions_pct": -20.0,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -4935,7 +4935,7 @@
       "name": "银河娱乐",
       "source_rank": 18,
       "latest_date": "2026-12-24",
-      "close": 30.94,
+      "close": 30.84,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -4945,20 +4945,20 @@
         "low": 24.3,
         "high": 43.9,
         "low_date": "2025-04-09",
-        "position_pct": 33.88,
-        "distance_from_low_pct": 27.33
+        "position_pct": 33.37,
+        "distance_from_low_pct": 26.91
       },
       "current_year_range": {
         "low": 28.68,
         "high": 44.22,
         "low_date": "2026-06-26",
-        "position_pct": 14.54,
-        "distance_from_low_pct": 7.88
+        "position_pct": 13.9,
+        "distance_from_low_pct": 7.53
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 1.58,
+      "return_120_sessions_pct": 1.25,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -5525,7 +5525,7 @@
       "name": "恒基地产",
       "source_rank": 34,
       "latest_date": "2026-12-24",
-      "close": 28.72,
+      "close": 28.68,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -5535,20 +5535,20 @@
         "low": 19.6,
         "high": 30.96,
         "low_date": "2025-04-09",
-        "position_pct": 80.28,
-        "distance_from_low_pct": 46.53
+        "position_pct": 79.93,
+        "distance_from_low_pct": 46.33
       },
       "current_year_range": {
         "low": 24.58,
         "high": 35.66,
         "low_date": "2026-07-02",
-        "position_pct": 37.36,
-        "distance_from_low_pct": 16.84
+        "position_pct": 37.0,
+        "distance_from_low_pct": 16.68
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": false,
-      "return_120_sessions_pct": 12.36,
+      "return_120_sessions_pct": 12.21,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -8297,7 +8297,7 @@
       "name": "商汤",
       "source_rank": 109,
       "latest_date": "2026-12-24",
-      "close": 0.995,
+      "close": 1.0,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -8307,20 +8307,20 @@
         "low": 1.24,
         "high": 2.94,
         "low_date": "2025-04-09",
-        "position_pct": -14.41,
-        "distance_from_low_pct": -19.76
+        "position_pct": -14.12,
+        "distance_from_low_pct": -19.35
       },
       "current_year_range": {
         "low": 0.95,
         "high": 2.8,
         "low_date": "2026-12-07",
-        "position_pct": 2.43,
-        "distance_from_low_pct": 4.74
+        "position_pct": 2.7,
+        "distance_from_low_pct": 5.26
       },
       "previous_year_low": true,
       "current_year_low": true,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -20.4,
+      "return_120_sessions_pct": -20.0,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": false,
@@ -9403,7 +9403,7 @@
       "name": "新世界发展",
       "source_rank": 139,
       "latest_date": "2026-12-24",
-      "close": 3.095,
+      "close": 3.1,
       "data_status": "fresh",
       "today_source": "sina",
       "prior_year": 2025,
@@ -9413,20 +9413,20 @@
         "low": 4.01,
         "high": 8.71,
         "low_date": "2025-01-22",
-        "position_pct": -19.47,
-        "distance_from_low_pct": -22.82
+        "position_pct": -19.36,
+        "distance_from_low_pct": -22.69
       },
       "current_year_range": {
         "low": 1.7,
         "high": 12.45,
         "low_date": "2026-11-26",
-        "position_pct": 12.98,
-        "distance_from_low_pct": 82.06
+        "position_pct": 13.02,
+        "distance_from_low_pct": 82.35
       },
       "previous_year_low": false,
       "current_year_low": false,
       "below_previous_year_low": true,
-      "return_120_sessions_pct": -51.94,
+      "return_120_sessions_pct": -51.86,
       "bearish_streak": 0,
       "falling_close_streak": 0,
       "suspicious_price_jump": true,
