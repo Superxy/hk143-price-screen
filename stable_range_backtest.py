@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HK143 Stable Range V1.2: weekly scan, no volatility cutoff."""
+"""HK143 Stable Range V1.3: weekly scan, no volatility cutoff."""
 from __future__ import annotations
 import argparse,json
 from pathlib import Path
@@ -15,6 +15,8 @@ A_LOW_STABLE=0.015
 B_LOW_MIN=0.015
 B_LOW_MAX=0.03
 ZONE=0.30
+MIN_AVG_AMOUNT=50_000_000
+AMOUNT_SESSIONS=20
 
 def load_stock(code):
     frames=[]
@@ -23,12 +25,13 @@ def load_stock(code):
         if p.exists():
             d=pd.read_csv(p,encoding="utf-8-sig")
             if {"date","open","high","low","close"}.issubset(d.columns):
-                frames.append(d[["date","open","high","low","close"]])
+                frames.append(d.reindex(columns=["date","open","high","low","close","amount"]))
     if not frames:return None
     d=pd.concat(frames,ignore_index=True).drop_duplicates("date")
     d["date"]=pd.to_datetime(d["date"],errors="coerce")
     for col in ("open","high","low","close"):d[col]=pd.to_numeric(d[col],errors="coerce")
-    d=d.dropna().sort_values("date")
+    d["amount"]=pd.to_numeric(d["amount"],errors="coerce")
+    d=d.dropna(subset=["date","open","high","low","close"]).sort_values("date")
     d=d[(d.open>0)&(d.high>0)&(d.low>0)&(d.close>0)&(d.high>=d.low)]
     return d.reset_index(drop=True) if len(d) else None
 
@@ -80,11 +83,18 @@ def main():
         c=aggregate_week(d,cs,min(ce,pd.Timestamp(target)))
         if p is None or c is None:
             coverage.append({"code":code,"name":names[code],"status":"week_data_missing","last_date":last});continue
+        window=d[d.date<=pd.Timestamp(target)].tail(AMOUNT_SESSIONS)
+        amounts=window["amount"]
+        if len(window)!=AMOUNT_SESSIONS or amounts.isna().any() or (amounts<0).any() or (amounts==float("inf")).any():
+            coverage.append({"code":code,"name":names[code],"status":"amount_missing","last_date":last});continue
+        avg_amount=float(amounts.mean())
+        if avg_amount<MIN_AVG_AMOUNT:
+            coverage.append({"code":code,"name":names[code],"status":"liquidity_excluded","last_date":last,"avg_daily_amount_hkd":avg_amount});continue
         kind=classify(p,c)
         width=c["high"]-c["low"]
         rows.append({"code":code,"name":names[code],
           "week":f'{cs:%Y-%m-%d}至{min(ce,pd.Timestamp(target)):%Y-%m-%d}',
-          "week_volatility_pct":c["volatility"]*100,"this_week_low":c["low"],
+          "avg_daily_amount_hkd":avg_amount,"week_volatility_pct":c["volatility"]*100,"this_week_low":c["low"],
           "buy_zone_upper":c["low"]+ZONE*width,"this_week_high":c["high"],
           "sell_zone_lower":c["high"]-ZONE*width,"type":kind,
           "previous_week":f'{ps:%Y-%m-%d}至{pe:%Y-%m-%d}',
@@ -93,17 +103,17 @@ def main():
           "high_change_pct":abs(c["high"]-p["high"])/((c["high"]+p["high"])/2)*100,
           "low_change_pct":(c["low"]-p["low"])/p["low"]*100,
           "current_sessions":c["sessions"],"current_first_session":c["first"],"current_last_session":c["last"]})
-        coverage.append({"code":code,"name":names[code],"status":"ok","last_date":last})
+        coverage.append({"code":code,"name":names[code],"status":"ok","last_date":last,"avg_daily_amount_hkd":avg_amount})
     rows.sort(key=lambda x:(x["week_volatility_pct"],x["code"]))
     all15=rows[:15]
     qualified15=[r for r in rows if r["type"] in ("A类","B类")][:15]
     OUT.mkdir(parents=True,exist_ok=True)
-    report={"meta":{"version":"V1.2","generated_at":datetime.now().astimezone().isoformat(),
+    report={"meta":{"version":"V1.3","generated_at":datetime.now().astimezone().isoformat(),
       "target_date":target,"current_week":f"{cs:%Y-%m-%d}至{min(ce,pd.Timestamp(target)):%Y-%m-%d}",
       "previous_week":f"{ps:%Y-%m-%d}至{pe:%Y-%m-%d}","universe":len(codes),
-      "loaded_ok":sum(x["status"]=="ok" for x in coverage),
-      "missing_or_stale":sum(x["status"]!="ok" for x in coverage),
-      "volatility_filter":None,"sort":"weekly volatility ascending",
+      "loaded_ok":sum(x["status"] in ("ok","liquidity_excluded","amount_missing") for x in coverage),
+      "missing_or_stale":sum(x["status"] not in ("ok","liquidity_excluded","amount_missing") for x in coverage),
+      "liquidity_min_hkd":MIN_AVG_AMOUNT,"liquidity_sessions":AMOUNT_SESSIONS,"liquidity_eligible":len(rows),"liquidity_excluded":sum(x["status"]=="liquidity_excluded" for x in coverage),"amount_missing":sum(x["status"]=="amount_missing" for x in coverage),"volatility_filter":None,"sort":"weekly volatility ascending",
       "all_top15_count":len(all15),"qualified_top15_count":len(qualified15),
       "A_rule":"high difference <=1.5%; absolute low difference <=1.5%",
       "B_rule":"high difference <=1.5%; current low rises >1.5% and <=3%",
@@ -115,23 +125,24 @@ def main():
     pd.DataFrame(qualified15).to_csv(OUT/"top15_A_B_qualified.csv",index=False,encoding="utf-8-sig")
     pd.DataFrame(qualified15).to_csv(OUT/"current_setups.csv",index=False,encoding="utf-8-sig")
     pd.DataFrame(coverage).to_csv(OUT/"coverage.csv",index=False,encoding="utf-8-sig")
-    headers=["周期（股票代码/名称）","周波动率","本周最低价","买入区上沿","本周最高价","卖出区下沿","类型"]
-    lines=["# HK143 稳定区间波段筛选 V1.2","",
+    headers=["周期（股票代码/名称）","20日日均成交额（万港元）","周波动率","本周最低价","买入区上沿","本周最高价","卖出区下沿","类型"]
+    lines=["# HK143 稳定区间波段筛选 V1.3","",
       f"- 本周：{report['meta']['current_week']}（截至目标交易日）",
       f"- 上周：{report['meta']['previous_week']}",
       f"- 数据覆盖：{report['meta']['loaded_ok']}/{len(codes)}",
-      "- 已取消4%—8%周波动率硬性过滤；所有有效股票参与排序。",
-      "- 表一：全体股票按本周波动率从低到高，取前15只。",
+      "- 已取消4%—8%周波动率硬性过滤；仅20日日均成交额≥5000万港元的股票参与排序。",
+      f"- 流动性合格：{len(rows)}；低成交额排除：{report['meta']['liquidity_excluded']}；成交额缺失：{report['meta']['amount_missing']}。",
+      "- 表一：流动性合格股票按本周波动率从低到高，取前15只。",
       "- 表二：仅符合A/B结构的股票按本周波动率从低到高，取前15只。"]
     def add_table(title,data):
-        lines.extend(["",f"## {title}","","|"+"|".join(headers)+"|","|"+"|".join(["---"]*7)+"|"])
+        lines.extend(["",f"## {title}","","|"+"|".join(headers)+"|","|"+"|".join(["---"]*8)+"|"])
         for r in data:
-            vals=[f'{r["week"]}｜{r["name"]}（{r["code"]}）',f'{r["week_volatility_pct"]:.2f}%',
+            vals=[f'{r["week"]}｜{r["name"]}（{r["code"]}）',f'{r["avg_daily_amount_hkd"]/10000:.2f}',f'{r["week_volatility_pct"]:.2f}%',
               f'{r["this_week_low"]:.3f}',f'{r["buy_zone_upper"]:.3f}',f'{r["this_week_high"]:.3f}',
               f'{r["sell_zone_lower"]:.3f}',r["type"]]
             lines.append("|"+"|".join(vals)+"|")
-        if not data:lines.append("|暂无符合股票||||||")
-    add_table("表一：全体股票波动率最低15只",all15)
+        if not data:lines.append("|暂无符合股票|||||||")
+    add_table("表一：流动性合格股票波动率最低15只",all15)
     add_table("表二：符合A/B形态的波动率最低15只",qualified15)
     lines.extend(["","## 类型判定说明","",
       "- A类：两周高点差≤1.5%，两周低点差≤1.5%。",
