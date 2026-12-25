@@ -1,6 +1,11 @@
 name: HK143 unadjusted daily prices and low-position screen
 
 on:
+  push:
+    paths:
+      - '.github/workflows/update.yml'
+      - 'cloud_run.py'
+      - 'daily_pipeline.py'
   schedule:
     # Main 19:17 HKT; recovery 23:37 HKT and 07:17 HKT (Tue-Sat).
     - cron: '17 11 * * 1-5'
