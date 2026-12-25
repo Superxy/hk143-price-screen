@@ -4,6 +4,9 @@ on:
     paths:
       - 'stable_range_backtest.py'
       - '.github/workflows/stable_range.yml'
+      - 'data/latest.json'
+      - 'data/2025/**'
+      - 'data/2026/**'
   workflow_dispatch:
     inputs:
       asof:
