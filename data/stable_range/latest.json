@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-25T12:48:20.794967+00:00",
+    "generated_at_hkt": "2026-12-25T13:08:21.965738+00:00",
     "target_session": "2026-12-24",
     "universe": 143,
     "loaded": 143,
@@ -38,7 +38,7 @@
       "avg_net_trade_return_pct": 2.3455708143240996,
       "avg_gross_trade_return_pct": 2.609106788047023,
       "sum_net_trade_returns_pct_not_compounded": 180.60895270295566,
-      "portfolio_return_pct_equal_weight_143": -0.7842731546802373,
+      "portfolio_return_pct_equal_weight_143": -0.7820734705288435,
       "max_drawdown_pct_equal_weight_143": -2.322712624342249,
       "open_positions_at_end": 30
     },
@@ -64,7 +64,7 @@
       "avg_net_trade_return_pct": 2.427352367293213,
       "avg_gross_trade_return_pct": 2.6910989254217212,
       "sum_net_trade_returns_pct_not_compounded": 228.17112252556203,
-      "portfolio_return_pct_equal_weight_143": -0.7627307113407644,
+      "portfolio_return_pct_equal_weight_143": -0.7605310271893817,
       "max_drawdown_pct_equal_weight_143": -2.5464646311951555,
       "open_positions_at_end": 35
     },
@@ -77,7 +77,7 @@
       "avg_net_trade_return_pct": 2.616530100814639,
       "avg_gross_trade_return_pct": 2.8807637844514953,
       "sum_net_trade_returns_pct_not_compounded": 353.23156360997626,
-      "portfolio_return_pct_equal_weight_143": -0.5043521183894284,
+      "portfolio_return_pct_equal_weight_143": -0.5021524342380457,
       "max_drawdown_pct_equal_weight_143": -2.8724976116180634,
       "open_positions_at_end": 39
     },
@@ -103,7 +103,7 @@
       "avg_net_trade_return_pct": 2.510242049646097,
       "avg_gross_trade_return_pct": 2.7742020455714393,
       "sum_net_trade_returns_pct_not_compounded": 404.1489699930216,
-      "portfolio_return_pct_equal_weight_143": -0.7098624361498662,
+      "portfolio_return_pct_equal_weight_143": -0.7076627519984502,
       "max_drawdown_pct_equal_weight_143": -3.3991858252209517,
       "open_positions_at_end": 45
     }
