@@ -154,7 +154,14 @@ def write_session_status_tables(root: Path, stocks, asof: date, calendar):
         history = read_history(root, code, asof)
         existing = set(history["date"].astype(str)) if not history.empty else set()
         suspensions = KNOWN_SUSPENSION_DATES.get(code, set())
-        for session in sorted(sessions):
+        # Match the audit's coverage window: begin at the first available
+        # historical bar (or the target session for a stock with no history).
+        first_recorded = min(date.fromisoformat(x) for x in existing) if existing else asof
+        stock_sessions = {
+            d.date().isoformat()
+            for d in calendar.sessions_in_range(pd.Timestamp(first_recorded), pd.Timestamp(asof))
+        }
+        for session in sorted(stock_sessions):
             if session in existing:
                 status = "NORMAL"
                 reason = "OHLCV record exists"
