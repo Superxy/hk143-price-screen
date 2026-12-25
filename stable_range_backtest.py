@@ -87,13 +87,16 @@ def simulate(code,name,d,months,allowed_type=None):
     setups,weeks=setup_map(d)
     x=d[d.date>=cutoff].copy().reset_index(drop=True)
     if x.empty: return [],[],[]
-    cash=1.0; shares=0.0; entry=0.0; entry_date=None; entry_type=None
+    cash=1.0; shares=0.0; entry=0.0; entry_date=None; entry_type=None; sell_target=None; last_period=None
     trades=[]; daily=[]; signals=[]
     active_setup=None
     for _,r in x.iterrows():
         dt=r.date; period=dt.to_period("W-FRI")
         # A completed setup becomes tradable only in the next calendar week.
         prev_period=period-1
+        if period != last_period:
+            active_setup=None
+            last_period=period
         if prev_period in setups and (allowed_type is None or setups[prev_period]["type"]==allowed_type):
             active_setup=setups[prev_period]
             signals.append({"code":code,"name":name,**active_setup,"tradable_from":dt.strftime("%Y-%m-%d")})
@@ -103,9 +106,10 @@ def simulate(code,name,d,months,allowed_type=None):
                 fill=min(float(r.open),buy) if r.open<=buy else buy
                 shares=cash*(1-COST_PER_SIDE)/fill
                 entry=fill; entry_date=dt; entry_type=active_setup["type"]
+                sell_target=active_setup["sell_zone_bottom"]
                 cash=0.0
         elif shares>0:
-            sell=active_setup["sell_zone_bottom"] if active_setup else float("inf")
+            sell=sell_target if sell_target is not None else float("inf")
             if r.high>=sell:
                 fill=max(float(r.open),sell) if r.open>=sell else sell
                 proceeds=shares*fill*(1-COST_PER_SIDE)
@@ -118,7 +122,7 @@ def simulate(code,name,d,months,allowed_type=None):
                     "sell_date":dt.strftime("%Y-%m-%d"),"buy_price":entry,"sell_price":fill,
                     "gross_return_pct":gross*100,"net_return_pct":net_return*100,
                     "holding_days":int((dt-entry_date).days)})
-                cash=proceeds; shares=0.0; entry=0.0; entry_date=None; entry_type=None
+                cash=proceeds; shares=0.0; entry=0.0; entry_date=None; entry_type=None; sell_target=None
                 # Do not re-enter on the same daily bar after selling.
         nav=cash+(shares*float(r.close) if shares else 0.0)
         daily.append({"date":dt.strftime("%Y-%m-%d"),"code":code,"name":name,"nav":nav,
