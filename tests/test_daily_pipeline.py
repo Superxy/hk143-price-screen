@@ -20,6 +20,18 @@ class GateTests(unittest.TestCase):
         xml = '<hevo><Block id="35" name="港股低价自选"><security market="UHKM" code="HK0762"/></Block></hevo>'
         for p in ["data/ths/blockstockV3.xml","data/ths/history/"+self.target+"_blockstockV3.xml"]:
             (self.root/p).write_text(xml)
+        (self.root/"data/market_calendar.csv").write_text(
+            "date,status\\n2026-12-01,MARKET_CLOSED\\n2026-12-02,TRADING_SESSION\\n",
+            encoding="utf-8"
+        )
+        status_lines = ["date,code,name,status,reason"]
+        status_lines.extend(
+            f"{self.target},{stock['code']},测试股票,NORMAL,OHLCV record exists"
+            for stock in self.l["stocks"]
+        )
+        (self.root/"data/stock_session_status.csv").write_text(
+            "\\n".join(status_lines) + "\\n", encoding="utf-8"
+        )
     def tearDown(self):
         self.tmp.cleanup()
     def save(self):
