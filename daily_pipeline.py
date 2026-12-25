@@ -1,5 +1,6 @@
 """Run one explicit HK session; publish only after all output gates pass."""
 import argparse
+import csv
 import json
 import subprocess
 import sys
@@ -21,6 +22,18 @@ def validate(root, target):
     require(m["total"] == m["fresh_count"] == len(l["stocks"]) == 143, "incomplete universe")
     require(m["stale_count"] == m["missing_count"] == 0, "stale/missing prices")
     require(m["history_gap_stocks"] == 0 and m["history_gap_count"] == 0, "historical data gaps remain after full-universe audit")
+    market_calendar_path = root / "data" / "market_calendar.csv"
+    stock_status_path = root / "data" / "stock_session_status.csv"
+    require(market_calendar_path.exists() and stock_status_path.exists(), "session status ledgers missing")
+    with market_calendar_path.open("r", encoding="utf-8-sig", newline="") as f:
+        market_rows = list(csv.DictReader(f))
+    with stock_status_path.open("r", encoding="utf-8-sig", newline="") as f:
+        status_rows = list(csv.DictReader(f))
+    require(bool(market_rows) and any(x["status"] == "MARKET_CLOSED" for x in market_rows), "market calendar incomplete")
+    require(bool(status_rows), "stock session status ledger empty")
+    require({x["status"] for x in status_rows}.issubset({"NORMAL", "SUSPENDED", "DATA_MISSING"}), "unknown stock session status")
+    require(not any(x["status"] == "DATA_MISSING" for x in status_rows), "unresolved DATA_MISSING sessions remain")
+    require({x["code"] for x in status_rows} == {x["code"] for x in l["stocks"]}, "stock status universe mismatch")
     require(len({x["code"] for x in l["stocks"]}) == 143, "duplicate universe")
     require(all(x["latest_date"] == target and x["data_status"] == "fresh" for x in l["stocks"]), "stock date mismatch")
     c = l["ranked_candidates"]
