@@ -81,7 +81,7 @@ def setup_map(d):
         }
     return setups,w
 
-def simulate(code,name,d,months):
+def simulate(code,name,d,months,allowed_type=None):
     cutoff=d.date.max()-pd.Timedelta(days=30.4375*months)
     # Keep enough pre-window history to build the two-week signal.
     setups,weeks=setup_map(d)
@@ -94,7 +94,7 @@ def simulate(code,name,d,months):
         dt=r.date; period=dt.to_period("W-FRI")
         # A completed setup becomes tradable only in the next calendar week.
         prev_period=period-1
-        if prev_period in setups:
+        if prev_period in setups and (allowed_type is None or setups[prev_period]["type"]==allowed_type):
             active_setup=setups[prev_period]
             signals.append({"code":code,"name":name,**active_setup,"tradable_from":dt.strftime("%Y-%m-%d")})
         if active_setup and shares==0:
@@ -104,8 +104,8 @@ def simulate(code,name,d,months):
                 shares=cash*(1-COST_PER_SIDE)/fill
                 entry=fill; entry_date=dt; entry_type=active_setup["type"]
                 cash=0.0
-        elif shares>0 and active_setup:
-            sell=active_setup["sell_zone_bottom"]
+        elif shares>0:
+            sell=active_setup["sell_zone_bottom"] if active_setup else float("inf")
             if r.high>=sell:
                 fill=max(float(r.open),sell) if r.open>=sell else sell
                 proceeds=shares*fill*(1-COST_PER_SIDE)
@@ -182,10 +182,17 @@ def main():
             all_trades.extend(t); all_daily.extend(day); all_signals.extend(sig)
     results={}
     for months in (3,6):
-        t=[z for z in all_trades if z["period_months"]==months]
-        day=[z for z in all_daily if z["period_months"]==months]
-        results[str(months)]=summarize(t,day,codes,months)
-        results[str(months)]["trades"]=t
+        for kind in ("A","B","ALL"):
+            t_all=[]; day_all=[]
+            for code,d in loaded.items():
+                t,day,_=simulate(code,names[code],d,months,None if kind=="ALL" else kind)
+                for z in t: z["period_months"]=months
+                for z in day: z["period_months"]=months
+                t_all.extend(t); day_all.extend(day)
+            key=f"{months}m_{kind}"
+            results[key]=summarize(t_all,day_all,codes,months)
+            results[key]["trades"]=t_all
+            results[key]["daily"]=day_all
     # Current actionable weekly watchlist: last two complete weeks form a setup, use the latest completed week only.
     current=[]
     for code,d in loaded.items():
@@ -203,24 +210,27 @@ def main():
       "exit_zone":"top 30% of latest qualifying completed weekly range",
       "transaction_cost_per_side_pct":COST_PER_SIDE*100,"round_trip_cost_pct":COST_PER_SIDE*200,
       "execution":"next-week daily OHLC threshold fill; no same-bar re-entry; incomplete current week excluded",
+      "backtest_variants":["A","B","ALL"],
       "caveat":"Unadjusted OHLC can be distorted by corporate actions; this is a research simulation, not a forecast or order."},
-      "summary":{k:{a:v for a,v in val.items() if a not in ("trades","equity_curve")} for k,val in results.items()},
+      "summary":{k:{a:v for a,v in val.items() if a not in ("trades","daily","equity_curve")} for k,val in results.items()},
       "current_setups":current,"coverage":coverage}
     (OUT/"latest.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     for months in (3,6):
-        pd.DataFrame(results[str(months)]["trades"]).to_csv(OUT/f"trades_{months}m.csv",index=False,encoding="utf-8-sig")
-        t=[z for z in all_daily if z["period_months"]==months]
-        pd.DataFrame(t).to_csv(OUT/f"daily_nav_{months}m.csv",index=False,encoding="utf-8-sig")
+        for kind in ("A","B","ALL"):
+            key=f"{months}m_{kind}"
+            pd.DataFrame(results[key]["trades"]).to_csv(OUT/f"trades_{months}m_{kind}.csv",index=False,encoding="utf-8-sig")
+            pd.DataFrame(results[key]["daily"]).to_csv(OUT/f"daily_nav_{months}m_{kind}.csv",index=False,encoding="utf-8-sig")
     pd.DataFrame(current).to_csv(OUT/"current_setups.csv",index=False,encoding="utf-8-sig")
     pd.DataFrame(coverage).to_csv(OUT/"coverage.csv",index=False,encoding="utf-8-sig")
     lines=["# 稳定区间波段策略｜HK143 回测报告","",
       f"- 数据目标日：{target}","- 股票池：143只；A横盘震荡、B缓慢抬高分别统计。","",
       "## 回测汇总","",
-      "|周期|平仓次数|胜率|平均单笔净收益|等权组合收益|最大回撤|期末持仓|",
-      "|---:|---:|---:|---:|---:|---:|---:|"]
+      "|周期/形态|平仓次数|胜率|平均单笔净收益|等权组合收益|最大回撤|期末持仓|",
+      "|---|---:|---:|---:|---:|---:|---:|"]
     for m in (3,6):
-        s=results[str(m)]
-        lines.append(f"|{m}个月|{s['closed_trades']}|{s['win_rate_pct']:.2f}%|{s['avg_net_trade_return_pct']:.3f}%|{s['portfolio_return_pct_equal_weight_143']:.3f}%|{s['max_drawdown_pct_equal_weight_143']:.3f}%|{s['open_positions_at_end']}|")
+      for kind,label in (("A","A横盘"),("B","B抬高"),("ALL","A+B合并")):
+        s=results[f"{m}m_{kind}"]
+        lines.append(f"|{m}个月 {label}|{s['closed_trades']}|{s['win_rate_pct']:.2f}%|{s['avg_net_trade_return_pct']:.3f}%|{s['portfolio_return_pct_equal_weight_143']:.3f}%|{s['max_drawdown_pct_equal_weight_143']:.3f}%|{s['open_positions_at_end']}|")
     lines += ["","## 当前符合形态的股票","","|代码|名称|类别|周波动率|前周高点|本周高点|前周低点|本周低点|买入区上沿|卖出区下沿|",
       "|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
     for s in current:
