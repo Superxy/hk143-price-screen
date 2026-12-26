@@ -1,8 +1,8 @@
 {
   "meta": {
     "target_session": "2026-12-24",
-    "generated_at_hkt": "2026-12-26 04:51:14 +0800",
-    "source_report_generated_at_hkt": "2026-12-26 04:50:54 +0800",
+    "generated_at_hkt": "2026-12-26 10:59:38 +0800",
+    "source_report_generated_at_hkt": "2026-12-26 10:59:18 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
     "candidate_count": 33,
@@ -250,7 +250,7 @@
       "prior_3_high": 1.035,
       "target_ohlc": {
         "open": 0.99,
-        "high": 1.005,
+        "high": 1.0,
         "low": 0.985,
         "close": 0.995
       },
