@@ -1,16 +1,16 @@
 {
   "meta": {
-    "target_session": "2026-12-24",
-    "generated_at_hkt": "2026-12-26 10:59:38 +0800",
+    "target_session": "2026-12-28",
+    "generated_at_hkt": "2026-12-29 05:28:51 +0800",
     "source_fresh_count": 143,
     "source_total": 143,
-    "source_candidate_count": 33,
-    "signal_candidates": 1,
-    "evaluated_count": 1,
+    "source_candidate_count": 44,
+    "signal_candidates": 0,
+    "evaluated_count": 0,
     "invalid_count": 0,
     "status_counts": {
       "scenario_pass": 0,
-      "rr_below_threshold": 1,
+      "rr_below_threshold": 0,
       "no_upside_resistance": 0,
       "over_8pct": 0,
       "data_not_verified": 0
@@ -22,37 +22,5 @@
     "rule_version": "conditional_risk_2b_retest_v1",
     "notice": "No future prices, no order, no guaranteed loss cap; fees/slippage not included"
   },
-  "assessments": [
-    {
-      "rank": 19,
-      "bucket": "仅2026年低位",
-      "code": "00856",
-      "name": "伟仕佳杰",
-      "target_session": "2026-12-24",
-      "signal_type": "二次回踩",
-      "close": 6.36,
-      "entry_reference": 6.41781,
-      "structure_invalidation": 6.169,
-      "loss_pct_to_stop": 3.88,
-      "risk_within_8pct": true,
-      "historical_resistance": 6.62,
-      "historical_resistance_date_window": [
-        "2026-12-17",
-        "2026-12-23"
-      ],
-      "reward_pct_to_resistance": 3.15,
-      "reward_risk_to_resistance": 0.81,
-      "hypothetical_2r_target": 6.91543,
-      "hypothetical_3r_target": 7.16424,
-      "risk_status": "rr_below_threshold",
-      "reference_low": 6.2,
-      "reference_low_date": "2026-12-16",
-      "notes": [
-        "已满足8%价格风险上限，但至历史反弹高点空间不足2R",
-        "参考价非明日开盘价，真实成交需确认港股最小价位、跳空、价差和交易费用",
-        "若触发前先跌破结构失效价，条件方案作废；失效价不保证止损按该价成交"
-      ],
-      "trigger_rule": "未来交易日向上突破参考触发价，且实际成交价接近参考价才重新评估；非订单"
-    }
-  ]
+  "assessments": []
 }
