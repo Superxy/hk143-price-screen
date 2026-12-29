@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2026-12-30 02:47:28 +0800",
+    "generated_at_hkt": "2026-12-30 05:55:04 +0800",
     "target_session_hkt": "2026-12-29",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -9,7 +9,7 @@
     "fresh_count": 143,
     "stale_count": 0,
     "missing_count": 0,
-    "download_failures": 5,
+    "download_failures": 2,
     "today_source_counts": {
       "sina": 5,
       "eastmoney": 0,
@@ -20,16 +20,7 @@
     ],
     "history_gap_stocks": 0,
     "history_gap_count": 0,
-    "history_repairs": [
-      {
-        "code": "02238",
-        "name": "广汽集团",
-        "initial_gap_count": 1,
-        "remaining_gap_count": 0,
-        "source": "tencent",
-        "remaining_dates": []
-      }
-    ],
+    "history_repairs": [],
     "market_calendar_file": "data/market_calendar.csv",
     "stock_status_file": "data/stock_session_status.csv",
     "stock_session_status_counts": {
@@ -10459,27 +10450,6 @@
     },
     {
       "stage": "today_source",
-      "source": "eastmoney",
-      "attempt": 1,
-      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02238",
-      "source": "sina",
-      "attempt": 1,
-      "error": "ValueError: sina returned none of the required gap dates"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02238",
-      "source": "sina",
-      "attempt": 2,
-      "error": "ValueError: sina returned none of the required gap dates"
-    },
-    {
-      "stage": "history_repair",
-      "code": "02238",
       "source": "eastmoney",
       "attempt": 1,
       "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
