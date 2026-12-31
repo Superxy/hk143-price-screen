@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_hkt": "2027-01-01 02:40:09 +0800",
+    "generated_at_hkt": "2027-01-01 05:31:17 +0800",
     "target_session_hkt": "2026-12-31",
     "price_type": "unadjusted",
     "currency": "HKD",
@@ -9,7 +9,7 @@
     "fresh_count": 143,
     "stale_count": 0,
     "missing_count": 0,
-    "download_failures": 2,
+    "download_failures": 1,
     "today_source_counts": {
       "sina": 5,
       "eastmoney": 0,
@@ -9627,12 +9627,6 @@
     }
   ],
   "errors": [
-    {
-      "stage": "today_source",
-      "source": "sina",
-      "attempt": 1,
-      "error": "TimeoutError: sina timeout after 20.0s"
-    },
     {
       "stage": "today_source",
       "source": "eastmoney",
