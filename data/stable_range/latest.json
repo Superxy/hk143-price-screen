@@ -1,18 +1,18 @@
 {
   "meta": {
     "version": "V1.3",
-    "generated_at": "2026-12-25T14:08:08.408301+00:00",
-    "target_date": "2026-12-24",
-    "current_week": "2026-12-21至2026-12-24",
-    "previous_week": "2026-12-14至2026-12-18",
+    "generated_at": "2027-01-01T21:01:48.900532+00:00",
+    "target_date": "2026-12-31",
+    "current_week": "2026-12-28至2026-12-31",
+    "previous_week": "2026-12-21至2026-12-25",
     "universe": 143,
     "loaded_ok": 143,
     "missing_or_stale": 0,
     "liquidity_min_hkd": 50000000,
     "liquidity_sessions": 20,
-    "liquidity_eligible": 111,
-    "liquidity_excluded": 29,
-    "amount_missing": 3,
+    "liquidity_eligible": 109,
+    "liquidity_excluded": 30,
+    "amount_missing": 4,
     "volatility_filter": null,
     "sort": "weekly volatility ascending",
     "all_top15_count": 15,
@@ -24,636 +24,636 @@
   },
   "top15_all": [
     {
-      "code": "00728",
-      "name": "中国电信",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 166203210.90899998,
-      "week_volatility_pct": 2.640642939150386,
-      "this_week_low": 4.355,
-      "buy_zone_upper": 4.3895,
-      "this_week_high": 4.47,
-      "sell_zone_lower": 4.4355,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.307334109429581,
-      "previous_week_low": 4.295,
-      "previous_week_high": 4.48,
-      "high_change_pct": 0.2234636871508531,
-      "low_change_pct": 1.3969732246798718,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00390",
-      "name": "中国中铁",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 61623143.071249984,
-      "week_volatility_pct": 2.8218694885361577,
-      "this_week_low": 2.835,
-      "buy_zone_upper": 2.859,
-      "this_week_high": 2.915,
-      "sell_zone_lower": 2.891,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.634581105169336,
-      "previous_week_low": 2.805,
-      "previous_week_high": 2.935,
-      "high_change_pct": 0.6837606837606843,
-      "low_change_pct": 1.069518716577533,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
       "code": "00788",
       "name": "中国铁塔",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 116247455.79775,
-      "week_volatility_pct": 2.86368843069874,
-      "this_week_low": 8.73,
-      "buy_zone_upper": 8.805,
-      "this_week_high": 8.98,
-      "sell_zone_lower": 8.905000000000001,
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 112229961.3165,
+      "week_volatility_pct": 1.9198193111236581,
+      "this_week_low": 8.855,
+      "buy_zone_upper": 8.906,
+      "this_week_high": 9.025,
+      "sell_zone_lower": 8.974,
       "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 2.3836549375709315,
-      "previous_week_low": 8.81,
-      "previous_week_high": 9.02,
-      "high_change_pct": 0.444444444444435,
-      "low_change_pct": -0.90805902383655,
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 2.86368843069874,
+      "previous_week_low": 8.73,
+      "previous_week_high": 8.98,
+      "high_change_pct": 0.4998611496806434,
+      "low_change_pct": 1.43184421534937,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "02601",
-      "name": "中国太保",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 307475651.12200004,
-      "week_volatility_pct": 3.023255813953479,
-      "this_week_low": 25.8,
-      "buy_zone_upper": 26.034,
-      "this_week_high": 26.58,
-      "sell_zone_lower": 26.346,
-      "type": "B类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.524861878453033,
-      "previous_week_low": 25.34,
-      "previous_week_high": 26.74,
-      "high_change_pct": 0.600150037509378,
-      "low_change_pct": 1.8153117600631448,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "06030",
-      "name": "中信证券",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 262688203.81950003,
-      "week_volatility_pct": 3.0549898167006,
-      "this_week_low": 19.64,
-      "buy_zone_upper": 19.82,
-      "this_week_high": 20.24,
-      "sell_zone_lower": 20.06,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.840886203423969,
-      "previous_week_low": 19.86,
-      "previous_week_high": 21.02,
-      "high_change_pct": 3.780901599612221,
-      "low_change_pct": -1.1077542799597124,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00101",
-      "name": "恒隆地产",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 61171164.3975,
-      "week_volatility_pct": 3.2121724429416805,
-      "this_week_low": 5.915,
-      "buy_zone_upper": 5.972,
-      "this_week_high": 6.105,
-      "sell_zone_lower": 6.048,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 3.6666666666666625,
-      "previous_week_low": 6.0,
-      "previous_week_high": 6.22,
-      "high_change_pct": 1.8661257606490764,
-      "low_change_pct": -1.416666666666666,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "01093",
-      "name": "石药集团",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 501536348.2700001,
-      "week_volatility_pct": 3.2455603184323403,
-      "this_week_low": 8.165,
-      "buy_zone_upper": 8.244499999999999,
-      "this_week_high": 8.43,
-      "sell_zone_lower": 8.3505,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 6.369820655534926,
-      "previous_week_low": 8.085,
-      "previous_week_high": 8.6,
-      "high_change_pct": 1.99647680563711,
-      "low_change_pct": 0.9894867037723968,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "01928",
-      "name": "金沙中国",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 328582241.74399996,
-      "week_volatility_pct": 3.3507853403141206,
-      "this_week_low": 9.55,
-      "buy_zone_upper": 9.646,
-      "this_week_high": 9.87,
-      "sell_zone_lower": 9.774,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 7.522356654392423,
-      "previous_week_low": 9.505,
-      "previous_week_high": 10.22,
-      "high_change_pct": 3.4843205574913036,
-      "low_change_pct": 0.47343503419252947,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00135",
-      "name": "昆仑能源",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 110208358.87674999,
-      "week_volatility_pct": 3.3635187580853785,
-      "this_week_low": 7.73,
-      "buy_zone_upper": 7.808000000000001,
-      "this_week_high": 7.99,
-      "sell_zone_lower": 7.912,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.495114006514655,
-      "previous_week_low": 7.675,
-      "previous_week_high": 8.02,
-      "high_change_pct": 0.3747657713928715,
-      "low_change_pct": 0.7166123778501707,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00763",
-      "name": "中兴通讯",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 110759674.6525,
-      "week_volatility_pct": 3.3639143730886856,
-      "this_week_low": 19.62,
-      "buy_zone_upper": 19.818,
-      "this_week_high": 20.28,
-      "sell_zone_lower": 20.082,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 8.620689655172423,
-      "previous_week_low": 18.56,
-      "previous_week_high": 20.16,
-      "high_change_pct": 0.5934718100890257,
-      "low_change_pct": 5.711206896551737,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00916",
-      "name": "龙源电力",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 72732647.60025,
-      "week_volatility_pct": 3.39321357285429,
-      "this_week_low": 5.01,
-      "buy_zone_upper": 5.061,
-      "this_week_high": 5.18,
-      "sell_zone_lower": 5.129,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.572564612326034,
-      "previous_week_low": 5.03,
-      "previous_week_high": 5.26,
-      "high_change_pct": 1.5325670498084305,
-      "low_change_pct": -0.3976143141153173,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00914",
-      "name": "海螺水泥",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 102401342.233,
-      "week_volatility_pct": 3.4097589653145106,
-      "this_week_low": 17.01,
-      "buy_zone_upper": 17.184,
-      "this_week_high": 17.59,
-      "sell_zone_lower": 17.416,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 3.712296983758704,
-      "previous_week_low": 17.24,
-      "previous_week_high": 17.88,
-      "high_change_pct": 1.635184663095569,
-      "low_change_pct": -1.334106728538265,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00780",
-      "name": "同程旅行",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 137306226.29475,
-      "week_volatility_pct": 3.429923122412763,
-      "this_week_low": 8.455,
-      "buy_zone_upper": 8.542,
-      "this_week_high": 8.745,
-      "sell_zone_lower": 8.658,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 6.987951807228916,
-      "previous_week_low": 8.3,
-      "previous_week_high": 8.88,
-      "high_change_pct": 1.531914893617039,
-      "low_change_pct": 1.8674698795180644,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "03908",
-      "name": "中金公司",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 220954359.60559997,
-      "week_volatility_pct": 3.4364261168384878,
-      "this_week_low": 14.55,
-      "buy_zone_upper": 14.700000000000001,
-      "this_week_high": 15.05,
-      "sell_zone_lower": 14.9,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.529616724738679,
-      "previous_week_low": 14.35,
-      "previous_week_high": 15.0,
-      "high_change_pct": 0.3327787021630663,
-      "low_change_pct": 1.393728222996523,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "06886",
-      "name": "华泰证券",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 76284928.735,
-      "week_volatility_pct": 3.6603221083455346,
-      "this_week_low": 13.66,
-      "buy_zone_upper": 13.81,
-      "this_week_high": 14.16,
-      "sell_zone_lower": 14.01,
-      "type": "都不满足",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.812030075187961,
-      "previous_week_low": 13.3,
-      "previous_week_high": 13.94,
-      "high_change_pct": 1.5658362989323888,
-      "low_change_pct": 2.7067669172932285,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    }
-  ],
-  "top15_qualified": [
-    {
-      "code": "00728",
-      "name": "中国电信",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 166203210.90899998,
-      "week_volatility_pct": 2.640642939150386,
-      "this_week_low": 4.355,
-      "buy_zone_upper": 4.3895,
-      "this_week_high": 4.47,
-      "sell_zone_lower": 4.4355,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.307334109429581,
-      "previous_week_low": 4.295,
-      "previous_week_high": 4.48,
-      "high_change_pct": 0.2234636871508531,
-      "low_change_pct": 1.3969732246798718,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00390",
-      "name": "中国中铁",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 61623143.071249984,
-      "week_volatility_pct": 2.8218694885361577,
-      "this_week_low": 2.835,
-      "buy_zone_upper": 2.859,
-      "this_week_high": 2.915,
-      "sell_zone_lower": 2.891,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.634581105169336,
-      "previous_week_low": 2.805,
-      "previous_week_high": 2.935,
-      "high_change_pct": 0.6837606837606843,
-      "low_change_pct": 1.069518716577533,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00788",
-      "name": "中国铁塔",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 116247455.79775,
-      "week_volatility_pct": 2.86368843069874,
-      "this_week_low": 8.73,
-      "buy_zone_upper": 8.805,
-      "this_week_high": 8.98,
-      "sell_zone_lower": 8.905000000000001,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 2.3836549375709315,
-      "previous_week_low": 8.81,
-      "previous_week_high": 9.02,
-      "high_change_pct": 0.444444444444435,
-      "low_change_pct": -0.90805902383655,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "02601",
-      "name": "中国太保",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 307475651.12200004,
-      "week_volatility_pct": 3.023255813953479,
-      "this_week_low": 25.8,
-      "buy_zone_upper": 26.034,
-      "this_week_high": 26.58,
-      "sell_zone_lower": 26.346,
-      "type": "B类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.524861878453033,
-      "previous_week_low": 25.34,
-      "previous_week_high": 26.74,
-      "high_change_pct": 0.600150037509378,
-      "low_change_pct": 1.8153117600631448,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "00135",
-      "name": "昆仑能源",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 110208358.87674999,
-      "week_volatility_pct": 3.3635187580853785,
-      "this_week_low": 7.73,
-      "buy_zone_upper": 7.808000000000001,
-      "this_week_high": 7.99,
-      "sell_zone_lower": 7.912,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.495114006514655,
-      "previous_week_low": 7.675,
-      "previous_week_high": 8.02,
-      "high_change_pct": 0.3747657713928715,
-      "low_change_pct": 0.7166123778501707,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "03908",
-      "name": "中金公司",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 220954359.60559997,
-      "week_volatility_pct": 3.4364261168384878,
-      "this_week_low": 14.55,
-      "buy_zone_upper": 14.700000000000001,
-      "this_week_high": 15.05,
-      "sell_zone_lower": 14.9,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.529616724738679,
-      "previous_week_low": 14.35,
-      "previous_week_high": 15.0,
-      "high_change_pct": 0.3327787021630663,
-      "low_change_pct": 1.393728222996523,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
       "code": "00293",
       "name": "国泰航空",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 225526765.52150005,
-      "week_volatility_pct": 3.7396121883656575,
-      "this_week_low": 14.44,
-      "buy_zone_upper": 14.602,
-      "this_week_high": 14.98,
-      "sell_zone_lower": 14.818,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.26116838487972,
-      "previous_week_low": 14.55,
-      "previous_week_high": 15.17,
-      "high_change_pct": 1.2603648424543914,
-      "low_change_pct": -0.7560137457044755,
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 189582109.6065,
+      "week_volatility_pct": 2.2464261402314505,
+      "this_week_low": 14.69,
+      "buy_zone_upper": 14.789,
+      "this_week_high": 15.02,
+      "sell_zone_lower": 14.921,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.7396121883656575,
+      "previous_week_low": 14.44,
+      "previous_week_high": 14.98,
+      "high_change_pct": 0.266666666666661,
+      "low_change_pct": 1.7313019390581719,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00012",
+      "name": "恒基地产",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1118315104258.2,
+      "week_volatility_pct": 2.384291725105188,
+      "this_week_low": 28.52,
+      "buy_zone_upper": 28.724,
+      "this_week_high": 29.2,
+      "sell_zone_lower": 28.996,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.054945054945051,
+      "previous_week_low": 27.3,
+      "previous_week_high": 28.68,
+      "high_change_pct": 1.7968210089841037,
+      "low_change_pct": 4.4688644688644645,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "01988",
+      "name": "民生银行",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 58489221.99124999,
+      "week_volatility_pct": 2.4000000000000057,
+      "this_week_low": 3.125,
+      "buy_zone_upper": 3.1475,
+      "this_week_high": 3.2,
+      "sell_zone_lower": 3.1775,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 7.118644067796609,
+      "previous_week_low": 2.95,
+      "previous_week_high": 3.16,
+      "high_change_pct": 1.2578616352201268,
+      "low_change_pct": 5.932203389830502,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00914",
+      "name": "海螺水泥",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 81241848.72749999,
+      "week_volatility_pct": 2.619324796274734,
+      "this_week_low": 17.18,
+      "buy_zone_upper": 17.314999999999998,
+      "this_week_high": 17.63,
+      "sell_zone_lower": 17.494999999999997,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.4097589653145106,
+      "previous_week_low": 17.01,
+      "previous_week_high": 17.59,
+      "high_change_pct": 0.22714366837023933,
+      "low_change_pct": 0.9994121105232108,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "03908",
+      "name": "中金公司",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 158622011.5686,
+      "week_volatility_pct": 2.689655172413797,
+      "this_week_low": 14.5,
+      "buy_zone_upper": 14.617,
+      "this_week_high": 14.89,
+      "sell_zone_lower": 14.773,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.4364261168384878,
+      "previous_week_low": 14.55,
+      "previous_week_high": 15.05,
+      "high_change_pct": 1.0688042752171019,
+      "low_change_pct": -0.3436426116838536,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
       "code": "00003",
       "name": "香港中华煤气",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 883281817761.45,
-      "week_volatility_pct": 3.7884203002144345,
-      "this_week_low": 6.995,
-      "buy_zone_upper": 7.0745000000000005,
-      "this_week_high": 7.26,
-      "sell_zone_lower": 7.1805,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 2.571428571428567,
-      "previous_week_low": 7.0,
-      "previous_week_high": 7.18,
-      "high_change_pct": 1.1080332409972309,
-      "low_change_pct": -0.07142857142856991,
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 881780325590.25,
+      "week_volatility_pct": 2.7758501040943813,
+      "this_week_low": 7.205,
+      "buy_zone_upper": 7.265000000000001,
+      "this_week_high": 7.405,
+      "sell_zone_lower": 7.345000000000001,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.7884203002144345,
+      "previous_week_low": 6.995,
+      "previous_week_high": 7.26,
+      "high_change_pct": 1.9774974428912442,
+      "low_change_pct": 3.0021443888491777,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "01099",
-      "name": "国药控股",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 82357271.95549999,
-      "week_volatility_pct": 3.917050691244238,
-      "this_week_low": 17.36,
-      "buy_zone_upper": 17.564,
-      "this_week_high": 18.04,
-      "sell_zone_lower": 17.836,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.063291139240522,
-      "previous_week_low": 17.38,
-      "previous_week_high": 18.26,
-      "high_change_pct": 1.2121212121212255,
-      "low_change_pct": -0.11507479861909997,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "01044",
-      "name": "恒安国际",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 147268238.25,
-      "week_volatility_pct": 3.9667896678966765,
-      "this_week_low": 21.68,
-      "buy_zone_upper": 21.938,
-      "this_week_high": 22.54,
-      "sell_zone_lower": 22.282,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 3.896103896103896,
-      "previous_week_low": 21.56,
-      "previous_week_high": 22.4,
-      "high_change_pct": 0.6230529595015603,
-      "low_change_pct": 0.5565862708719899,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
-    },
-    {
-      "code": "01997",
-      "name": "九龙仓置业",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 169651465.325,
-      "week_volatility_pct": 4.211187932118153,
-      "this_week_low": 31.82,
-      "buy_zone_upper": 32.222,
-      "this_week_high": 33.16,
-      "sell_zone_lower": 32.757999999999996,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.079365079365084,
-      "previous_week_low": 31.5,
-      "previous_week_high": 33.1,
-      "high_change_pct": 0.18110473890732018,
-      "low_change_pct": 1.0158730158730167,
-      "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
       "code": "06818",
       "name": "中国光大银行",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 58075796.6645,
-      "week_volatility_pct": 4.217926186291727,
-      "this_week_low": 2.845,
-      "buy_zone_upper": 2.8810000000000002,
-      "this_week_high": 2.965,
-      "sell_zone_lower": 2.929,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.871886120996442,
-      "previous_week_low": 2.81,
-      "previous_week_high": 2.975,
-      "high_change_pct": 0.3367003367003445,
-      "low_change_pct": 1.2455516014234926,
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 56674593.3215,
+      "week_volatility_pct": 2.9010238907849817,
+      "this_week_low": 2.93,
+      "buy_zone_upper": 2.9555000000000002,
+      "this_week_high": 3.015,
+      "sell_zone_lower": 2.9895,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.217926186291727,
+      "previous_week_low": 2.845,
+      "previous_week_high": 2.965,
+      "high_change_pct": 1.6722408026755942,
+      "low_change_pct": 2.987697715289981,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
-      "code": "02899",
-      "name": "紫金矿业",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 1031363043.9464998,
-      "week_volatility_pct": 4.426229508196729,
-      "this_week_low": 24.4,
-      "buy_zone_upper": 24.724,
-      "this_week_high": 25.48,
-      "sell_zone_lower": 25.156,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 5.293631100082718,
-      "previous_week_low": 24.18,
-      "previous_week_high": 25.46,
-      "high_change_pct": 0.07852375343541254,
-      "low_change_pct": 0.9098428453267116,
+      "code": "03988",
+      "name": "中国银行",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1062023323.2742498,
+      "week_volatility_pct": 2.997502081598663,
+      "this_week_low": 6.005,
+      "buy_zone_upper": 6.059,
+      "this_week_high": 6.185,
+      "sell_zone_lower": 6.130999999999999,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.8823529411764675,
+      "previous_week_low": 5.78,
+      "previous_week_high": 6.12,
+      "high_change_pct": 1.0564811052417638,
+      "low_change_pct": 3.8927335640138345,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
-      "code": "00168",
-      "name": "青岛啤酒",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 149554029.68199998,
-      "week_volatility_pct": 4.577300326950025,
-      "this_week_low": 42.82,
-      "buy_zone_upper": 43.408,
-      "this_week_high": 44.78,
-      "sell_zone_lower": 44.192,
-      "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 3.488372093023256,
-      "previous_week_low": 43.0,
-      "previous_week_high": 44.5,
-      "high_change_pct": 0.6272401433691782,
-      "low_change_pct": -0.41860465116279005,
+      "code": "00883",
+      "name": "中国海洋石油",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1057493578.3839998,
+      "week_volatility_pct": 3.027522935779817,
+      "this_week_low": 21.8,
+      "buy_zone_upper": 21.998,
+      "this_week_high": 22.46,
+      "sell_zone_lower": 22.262,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.722326454033766,
+      "previous_week_low": 21.32,
+      "previous_week_high": 22.54,
+      "high_change_pct": 0.35555555555554796,
+      "low_change_pct": 2.251407129455912,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00027",
+      "name": "银河娱乐",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1826750808976.15,
+      "week_volatility_pct": 3.063885267275102,
+      "this_week_low": 30.68,
+      "buy_zone_upper": 30.962,
+      "this_week_high": 31.62,
+      "sell_zone_lower": 31.338,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.347826086956523,
+      "previous_week_low": 30.36,
+      "previous_week_high": 31.68,
+      "high_change_pct": 0.18957345971563577,
+      "low_change_pct": 1.054018445322794,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00386",
+      "name": "中国石油化工股份",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 374496972.89125,
+      "week_volatility_pct": 3.3477321814254912,
+      "this_week_low": 4.63,
+      "buy_zone_upper": 4.6765,
+      "this_week_high": 4.785,
+      "sell_zone_lower": 4.7385,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.217536071032195,
+      "previous_week_low": 4.505,
+      "previous_week_high": 4.695,
+      "high_change_pct": 1.898734177215187,
+      "low_change_pct": 2.774694783573807,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "01876",
+      "name": "百威亚太",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 52320520.6195,
+      "week_volatility_pct": 3.3524121013900254,
+      "this_week_low": 6.115,
+      "buy_zone_upper": 6.1765,
+      "this_week_high": 6.32,
+      "sell_zone_lower": 6.258500000000001,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.152027027027022,
+      "previous_week_low": 5.92,
+      "previous_week_high": 6.225,
+      "high_change_pct": 1.514547628537276,
+      "low_change_pct": 3.2939189189189233,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "02331",
+      "name": "李宁",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 189423629.59950003,
+      "week_volatility_pct": 3.362001563721669,
+      "this_week_low": 12.79,
+      "buy_zone_upper": 12.919,
+      "this_week_high": 13.22,
+      "sell_zone_lower": 13.091000000000001,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.1503523884103455,
+      "previous_week_low": 12.77,
+      "previous_week_high": 13.3,
+      "high_change_pct": 0.6033182503770743,
+      "low_change_pct": 0.15661707126076407,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "01398",
+      "name": "工商银行",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1369056057.7047498,
+      "week_volatility_pct": 3.4177215189873364,
+      "this_week_low": 7.9,
+      "buy_zone_upper": 7.981,
+      "this_week_high": 8.17,
+      "sell_zone_lower": 8.089,
+      "type": "都不满足",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.242463958060281,
+      "previous_week_low": 7.63,
+      "previous_week_high": 8.03,
+      "high_change_pct": 1.7283950617284023,
+      "low_change_pct": 3.538663171690701,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    }
+  ],
+  "top15_qualified": [
+    {
+      "code": "00788",
+      "name": "中国铁塔",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 112229961.3165,
+      "week_volatility_pct": 1.9198193111236581,
+      "this_week_low": 8.855,
+      "buy_zone_upper": 8.906,
+      "this_week_high": 9.025,
+      "sell_zone_lower": 8.974,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 2.86368843069874,
+      "previous_week_low": 8.73,
+      "previous_week_high": 8.98,
+      "high_change_pct": 0.4998611496806434,
+      "low_change_pct": 1.43184421534937,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00293",
+      "name": "国泰航空",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 189582109.6065,
+      "week_volatility_pct": 2.2464261402314505,
+      "this_week_low": 14.69,
+      "buy_zone_upper": 14.789,
+      "this_week_high": 15.02,
+      "sell_zone_lower": 14.921,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.7396121883656575,
+      "previous_week_low": 14.44,
+      "previous_week_high": 14.98,
+      "high_change_pct": 0.266666666666661,
+      "low_change_pct": 1.7313019390581719,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00914",
+      "name": "海螺水泥",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 81241848.72749999,
+      "week_volatility_pct": 2.619324796274734,
+      "this_week_low": 17.18,
+      "buy_zone_upper": 17.314999999999998,
+      "this_week_high": 17.63,
+      "sell_zone_lower": 17.494999999999997,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.4097589653145106,
+      "previous_week_low": 17.01,
+      "previous_week_high": 17.59,
+      "high_change_pct": 0.22714366837023933,
+      "low_change_pct": 0.9994121105232108,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "03908",
+      "name": "中金公司",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 158622011.5686,
+      "week_volatility_pct": 2.689655172413797,
+      "this_week_low": 14.5,
+      "buy_zone_upper": 14.617,
+      "this_week_high": 14.89,
+      "sell_zone_lower": 14.773,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.4364261168384878,
+      "previous_week_low": 14.55,
+      "previous_week_high": 15.05,
+      "high_change_pct": 1.0688042752171019,
+      "low_change_pct": -0.3436426116838536,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00883",
+      "name": "中国海洋石油",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1057493578.3839998,
+      "week_volatility_pct": 3.027522935779817,
+      "this_week_low": 21.8,
+      "buy_zone_upper": 21.998,
+      "this_week_high": 22.46,
+      "sell_zone_lower": 22.262,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.722326454033766,
+      "previous_week_low": 21.32,
+      "previous_week_high": 22.54,
+      "high_change_pct": 0.35555555555554796,
+      "low_change_pct": 2.251407129455912,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00027",
+      "name": "银河娱乐",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 1826750808976.15,
+      "week_volatility_pct": 3.063885267275102,
+      "this_week_low": 30.68,
+      "buy_zone_upper": 30.962,
+      "this_week_high": 31.62,
+      "sell_zone_lower": 31.338,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.347826086956523,
+      "previous_week_low": 30.36,
+      "previous_week_high": 31.68,
+      "high_change_pct": 0.18957345971563577,
+      "low_change_pct": 1.054018445322794,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "02331",
+      "name": "李宁",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 189423629.59950003,
+      "week_volatility_pct": 3.362001563721669,
+      "this_week_low": 12.79,
+      "buy_zone_upper": 12.919,
+      "this_week_high": 13.22,
+      "sell_zone_lower": 13.091000000000001,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.1503523884103455,
+      "previous_week_low": 12.77,
+      "previous_week_high": 13.3,
+      "high_change_pct": 0.6033182503770743,
+      "low_change_pct": 0.15661707126076407,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "06060",
+      "name": "众安在线",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 50921931.68775,
+      "week_volatility_pct": 3.5443037974683462,
+      "this_week_low": 7.9,
+      "buy_zone_upper": 7.984,
+      "this_week_high": 8.18,
+      "sell_zone_lower": 8.096,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.69543147208122,
+      "previous_week_low": 7.88,
+      "previous_week_high": 8.25,
+      "high_change_pct": 0.8520998174071854,
+      "low_change_pct": 0.25380710659899064,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "01044",
+      "name": "恒安国际",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 74449170.86700001,
+      "week_volatility_pct": 3.6144578313253066,
+      "this_week_low": 21.58,
+      "buy_zone_upper": 21.814,
+      "this_week_high": 22.36,
+      "sell_zone_lower": 22.125999999999998,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.9667896678966765,
+      "previous_week_low": 21.68,
+      "previous_week_high": 22.54,
+      "high_change_pct": 0.8017817371937627,
+      "low_change_pct": -0.46125461254613204,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "01099",
+      "name": "国药控股",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 73928574.69250001,
+      "week_volatility_pct": 3.7649743297204794,
+      "this_week_low": 17.53,
+      "buy_zone_upper": 17.728,
+      "this_week_high": 18.19,
+      "sell_zone_lower": 17.992,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.917050691244238,
+      "previous_week_low": 17.36,
+      "previous_week_high": 18.04,
+      "high_change_pct": 0.8280430582390401,
+      "low_change_pct": 0.9792626728110697,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "09633",
+      "name": "农夫山泉",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 222064941.1435,
+      "week_volatility_pct": 3.834931221342233,
+      "this_week_low": 47.98,
+      "buy_zone_upper": 48.532,
+      "this_week_high": 49.82,
+      "sell_zone_lower": 49.268,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 5.095541401273882,
+      "previous_week_low": 47.1,
+      "previous_week_high": 49.5,
+      "high_change_pct": 0.6443817962142576,
+      "low_change_pct": 1.8683651804670816,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "00688",
+      "name": "中国海外发展",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 219214036.72999996,
+      "week_volatility_pct": 3.8781163434903037,
+      "this_week_low": 10.83,
+      "buy_zone_upper": 10.956,
+      "this_week_high": 11.25,
+      "sell_zone_lower": 11.124,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 6.622516556291385,
+      "previous_week_low": 10.57,
+      "previous_week_high": 11.27,
+      "high_change_pct": 0.17761989342806014,
+      "low_change_pct": 2.4597918637653717,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "06186",
+      "name": "中国飞鹤",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 66939792.302250005,
+      "week_volatility_pct": 3.921568627450984,
+      "this_week_low": 3.06,
+      "buy_zone_upper": 3.096,
+      "this_week_high": 3.18,
+      "sell_zone_lower": 3.144,
+      "type": "A类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 3.721682847896447,
+      "previous_week_low": 3.09,
+      "previous_week_high": 3.205,
+      "high_change_pct": 0.7830853563038344,
+      "low_change_pct": -0.9708737864077607,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     },
     {
       "code": "01776",
       "name": "广发证券",
-      "week": "2026-12-21至2026-12-24",
-      "avg_daily_amount_hkd": 84384263.80649999,
-      "week_volatility_pct": 4.590818363273462,
-      "this_week_low": 15.03,
-      "buy_zone_upper": 15.237,
-      "this_week_high": 15.72,
-      "sell_zone_lower": 15.513,
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 68436472.8575,
+      "week_volatility_pct": 4.339250493096635,
+      "this_week_low": 15.21,
+      "buy_zone_upper": 15.408000000000001,
+      "this_week_high": 15.87,
+      "sell_zone_lower": 15.672,
       "type": "A类",
-      "previous_week": "2026-12-14至2026-12-18",
-      "previous_week_volatility_pct": 4.566823371390193,
-      "previous_week_low": 14.89,
-      "previous_week_high": 15.57,
-      "high_change_pct": 0.9587727708533101,
-      "low_change_pct": 0.9402283411685614,
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 4.590818363273462,
+      "previous_week_low": 15.03,
+      "previous_week_high": 15.72,
+      "high_change_pct": 0.949667616334274,
+      "low_change_pct": 1.1976047904191716,
       "current_sessions": 4,
-      "current_first_session": "2026-12-21",
-      "current_last_session": "2026-12-24"
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
+    },
+    {
+      "code": "03323",
+      "name": "中国建材",
+      "week": "2026-12-28至2026-12-31",
+      "avg_daily_amount_hkd": 64007750.8555,
+      "week_volatility_pct": 5.3130929791271395,
+      "this_week_low": 2.635,
+      "buy_zone_upper": 2.6769999999999996,
+      "this_week_high": 2.775,
+      "sell_zone_lower": 2.7329999999999997,
+      "type": "B类",
+      "previous_week": "2026-12-21至2026-12-25",
+      "previous_week_volatility_pct": 6.165703275529853,
+      "previous_week_low": 2.595,
+      "previous_week_high": 2.755,
+      "high_change_pct": 0.7233273056057874,
+      "low_change_pct": 1.5414258188824506,
+      "current_sessions": 4,
+      "current_first_session": "2026-12-28",
+      "current_last_session": "2026-12-31"
     }
   ],
   "coverage": [
@@ -661,999 +661,998 @@
       "code": "00003",
       "name": "香港中华煤气",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 883281817761.45
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 881780325590.25
     },
     {
       "code": "00012",
       "name": "恒基地产",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1166277229591.65
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1118315104258.2
     },
     {
       "code": "00017",
       "name": "新世界发展",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 533194861235.4
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 681911379608.95
     },
     {
       "code": "00020",
       "name": "商汤",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 2933017042663.0
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 2504607517754.6
     },
     {
       "code": "00027",
       "name": "银河娱乐",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1752243111728.5
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1826750808976.15
     },
     {
       "code": "00101",
       "name": "恒隆地产",
-      "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 61171164.3975
+      "status": "liquidity_excluded",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 47924785.33099999
     },
     {
       "code": "00135",
       "name": "昆仑能源",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 110208358.87674999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 107904769.9135
     },
     {
       "code": "00144",
       "name": "招商局港口",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 92954251.17300001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 83902688.4845
     },
     {
       "code": "00151",
       "name": "中国旺旺",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 31250300.925749995
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 27275839.415499996
     },
     {
       "code": "00152",
       "name": "深圳国际",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 28140852.297249995
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 25890174.8925
     },
     {
       "code": "00168",
       "name": "青岛啤酒",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 149554029.68199998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 155188580.042
     },
     {
       "code": "00175",
       "name": "吉利汽车",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 650824287.117
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 636492141.7724999
     },
     {
       "code": "00241",
       "name": "阿里健康",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 208926549.78025
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 162288321.53500003
     },
     {
       "code": "00257",
       "name": "光大环境",
-      "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 45833019.173250005
+      "status": "ok",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 52508739.18700001
     },
     {
       "code": "00268",
       "name": "金蝶国际",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 183192542.609
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 191084440.72675
     },
     {
       "code": "00285",
       "name": "比亚迪电子",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 132810087.03360002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 110083795.4916
     },
     {
       "code": "00291",
       "name": "华润啤酒",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 433944157.78550005
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 439380623.3325
     },
     {
       "code": "00293",
       "name": "国泰航空",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 225526765.52150005
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 189582109.6065
     },
     {
       "code": "00322",
       "name": "康师傅控股",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 167764412.51250002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 146318262.6315
     },
     {
       "code": "00354",
       "name": "中国软件国际",
-      "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 56619117.110249996
+      "status": "liquidity_excluded",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 36338868.9665
     },
     {
       "code": "00358",
       "name": "江西铜业股份",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 179577694.708
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 185913228.5515
     },
     {
       "code": "00371",
       "name": "北控水务集团",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 45092343.957499996
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 44032825.150750004
     },
     {
       "code": "00384",
       "name": "中国燃气",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 159202998.18325
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 84897095.39250001
     },
     {
       "code": "00386",
       "name": "中国石油化工股份",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 419618125.90825003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 374496972.89125
     },
     {
       "code": "00390",
       "name": "中国中铁",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 61623143.071249984
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 59097449.9385
     },
     {
       "code": "00392",
       "name": "北京控股",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 30588630.322000004
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 28273740.939499997
     },
     {
       "code": "00425",
       "name": "敏实集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 95320315.17300001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 84764941.604
     },
     {
       "code": "00631",
       "name": "三一国际",
-      "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 45105307.61025
+      "status": "ok",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 59313850.21075
     },
     {
       "code": "00639",
       "name": "首钢资源",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 22430861.922250003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 16903712.3045
     },
     {
       "code": "00688",
       "name": "中国海外发展",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 245287359.286
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 219214036.72999996
     },
     {
       "code": "00728",
       "name": "中国电信",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 166203210.90899998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 219563800.21999997
     },
     {
       "code": "00753",
       "name": "中国国航",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 56084995.181499995
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 52457417.68574999
     },
     {
       "code": "00762",
       "name": "中国联通",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 346770422.949
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 366242494.00750005
     },
     {
       "code": "00763",
       "name": "中兴通讯",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 110759674.6525
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 97346498.151
     },
     {
       "code": "00772",
       "name": "阅文集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 112187750.422
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 90028687.312
     },
     {
       "code": "00780",
       "name": "同程旅行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 137306226.29475
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 62679885.895500004
     },
     {
       "code": "00788",
       "name": "中国铁塔",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 116247455.79775
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 112229961.3165
     },
     {
       "code": "00836",
       "name": "华润电力",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 165402079.50050002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 165806555.1575
     },
     {
       "code": "00856",
       "name": "伟仕佳杰",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 13855063.5845
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 12378914.1345
     },
     {
       "code": "00857",
       "name": "中国石油股份",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 735541658.7497499
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 681724531.3387501
     },
     {
       "code": "00867",
       "name": "康哲药业",
-      "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 51581792.58675001
+      "status": "liquidity_excluded",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 42467722.660000004
     },
     {
       "code": "00881",
       "name": "中升控股",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 19874290.4275
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 18320433.3415
     },
     {
       "code": "00883",
       "name": "中国海洋石油",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1046704309.7969999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1057493578.3839998
     },
     {
       "code": "00902",
       "name": "华能国际电力",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 148738724.61775002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 148281847.65175
     },
     {
       "code": "00914",
       "name": "海螺水泥",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 102401342.233
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 81241848.72749999
     },
     {
       "code": "00916",
       "name": "龙源电力",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 72732647.60025
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 58017549.46750001
     },
     {
       "code": "00939",
       "name": "建设银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 2476659855.36235
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 2298166822.19375
     },
     {
       "code": "00960",
       "name": "龙湖集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 164499429.80295
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 102355333.43995002
     },
     {
       "code": "00968",
       "name": "信义光能",
-      "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 51002883.796749994
+      "status": "liquidity_excluded",
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 45100897.57025
     },
     {
       "code": "00992",
       "name": "联想集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1815893656.582
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1505939461.4539998
     },
     {
       "code": "00995",
       "name": "安徽皖通高速公路",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 15252854.433500001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 20302671.7255
     },
     {
       "code": "00998",
       "name": "中信银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 172904774.105
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 166677558.57199997
     },
     {
       "code": "01024",
       "name": "快手",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1182692066.4085
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1089424439.1535
     },
     {
       "code": "01044",
       "name": "恒安国际",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 147268238.25
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 74449170.86700001
     },
     {
       "code": "01070",
       "name": "TCL电子",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 108905606.47049999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 111060903.13800001
     },
     {
       "code": "01072",
       "name": "东方电气",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 40168052.42999999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 32910183.710499994
     },
     {
       "code": "01093",
       "name": "石药集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 501536348.2700001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 446058173.30175
     },
     {
       "code": "01099",
       "name": "国药控股",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 82357271.95549999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 73928574.69250001
     },
     {
       "code": "01109",
       "name": "华润置地",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 664943187.4786999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 630445718.5065
     },
     {
       "code": "01128",
       "name": "永利澳门",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 18127226.623749997
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 17194475.32225
     },
     {
       "code": "01133",
       "name": "哈尔滨电气",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 36226127.715500005
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 27897303.495000005
     },
     {
       "code": "01138",
       "name": "中远海能",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 196504516.2336
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 199657485.5486
     },
     {
       "code": "01157",
       "name": "中联重科",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 28305352.616000004
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 30896412.140499998
     },
     {
       "code": "01171",
       "name": "兖矿能源",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 306332043.9005
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 288255881.0825
     },
     {
       "code": "01177",
       "name": "中国生物制药",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 531090314.22874993
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 453434802.59075004
     },
     {
       "code": "01199",
       "name": "中远海运港口",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 30912200.35
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 32364011.291500002
     },
     {
       "code": "01208",
       "name": "五矿资源",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 138636945.62725002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 131770862.66599998
     },
     {
       "code": "01209",
       "name": "华润万象生活",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 122516324.77300003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 112313052.73700002
     },
     {
       "code": "01288",
       "name": "农业银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 731831535.9377501
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 916392496.6472499
     },
     {
       "code": "01339",
       "name": "中国人民保险集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 146294278.1412
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 137558064.54845002
     },
     {
       "code": "01357",
       "name": "美图公司",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 125979950.45325
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 109572371.978
     },
     {
       "code": "01378",
       "name": "中国宏桥",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 470763133.938
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 422135057.427
     },
     {
       "code": "01385",
       "name": "上海复旦",
       "status": "amount_missing",
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-31"
     },
     {
       "code": "01398",
       "name": "工商银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1388737943.20975
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1369056057.7047498
     },
     {
       "code": "01428",
       "name": "耀才证券金融",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 27662390.234749995
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 24613991.17875
     },
     {
       "code": "01478",
       "name": "丘钛科技",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 20289995.65275
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 22246670.05275
     },
     {
       "code": "01530",
       "name": "三生制药",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 333103829.5
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 245290271.13200003
     },
     {
       "code": "01658",
       "name": "邮储银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 328464609.8504999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 284384687.58675
     },
     {
       "code": "01766",
       "name": "中国中车",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 162685765.8625
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 180368657.25375003
     },
     {
       "code": "01776",
       "name": "广发证券",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 84384263.80649999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 68436472.8575
     },
     {
       "code": "01787",
       "name": "山东黄金",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 206126109.56954998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 172462738.24304998
     },
     {
       "code": "01810",
       "name": "小米集团",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 3492042616.7274003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 2825767178.5604005
     },
     {
       "code": "01816",
       "name": "中广核电力",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 253339452.33574995
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 249076191.21424994
     },
     {
       "code": "01818",
       "name": "招金矿业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 244664211.7665
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 233594404.296
     },
     {
       "code": "01833",
       "name": "平安好医生",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 29809977.942500003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 25165757.139749996
     },
     {
       "code": "01876",
       "name": "百威亚太",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 56710828.41324999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 52320520.6195
     },
     {
       "code": "01898",
       "name": "中煤能源",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 202321343.99675
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 196583027.599
     },
     {
       "code": "01919",
       "name": "中远海控",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 306742388.678
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 290563543.45199996
     },
     {
       "code": "01928",
       "name": "金沙中国",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 328582241.74399996
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 158751198.99025002
     },
     {
       "code": "01988",
       "name": "民生银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 70225413.87725
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 58489221.99124999
     },
     {
       "code": "01997",
       "name": "九龙仓置业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 169651465.325
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 118009447.567
     },
     {
       "code": "01999",
       "name": "敏华控股",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 16441436.032249998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 14670920.44525
     },
     {
       "code": "02018",
       "name": "瑞声科技",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 247613842.13650003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 211199538.79799995
     },
     {
       "code": "02208",
       "name": "金风科技",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 41324468.749
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 33824137.79400001
     },
     {
       "code": "02228",
       "name": "晶泰控股",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 334927883.28525
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 358692167.16975003
     },
     {
       "code": "02238",
       "name": "广汽集团",
-      "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 10161335.618999999
+      "status": "amount_missing",
+      "last_date": "2026-12-31"
     },
     {
       "code": "02282",
       "name": "美高梅中国",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 37505407.25575
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 32434162.339749992
     },
     {
       "code": "02319",
       "name": "蒙牛乳业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 464758149.8825
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 397401856.05649996
     },
     {
       "code": "02328",
       "name": "中国财险",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 426535685.15549994
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 394997333.5619999
     },
     {
       "code": "02331",
       "name": "李宁",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 218289705.5505
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 189423629.59950003
     },
     {
       "code": "02333",
       "name": "长城汽车",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 127302650.56675
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 124828370.5355
     },
     {
       "code": "02380",
       "name": "中国电力",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 27447215.559250005
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 30108325.58375
     },
     {
       "code": "02386",
       "name": "中石化炼化工程",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 25662647.419999998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 25504167.669999998
     },
     {
       "code": "02400",
       "name": "心动公司",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 185805918.9965
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 198987932.916
     },
     {
       "code": "02498",
       "name": "速腾聚创",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 48039731.024000004
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 41450867.897
     },
     {
       "code": "02600",
       "name": "中国铝业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 259961296.85974997
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 228798965.4835
     },
     {
       "code": "02601",
       "name": "中国太保",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 307475651.12200004
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 238113662.08700004
     },
     {
       "code": "02607",
       "name": "上海医药",
       "status": "amount_missing",
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-31"
     },
     {
       "code": "02611",
       "name": "国泰海通",
       "status": "amount_missing",
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-31"
     },
     {
       "code": "02628",
       "name": "中国人寿",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 864288306.103
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 583196479.249
     },
     {
       "code": "02727",
       "name": "上海电气",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 28249982.15725
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 24702845.25275
     },
     {
       "code": "02883",
       "name": "中海油田服务",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 65483772.9607
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 60381037.23545001
     },
     {
       "code": "02899",
       "name": "紫金矿业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1031363043.9464998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 944873236.2294998
     },
     {
       "code": "03323",
       "name": "中国建材",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 124063320.56649998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 64007750.8555
     },
     {
       "code": "03328",
       "name": "交通银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 342211524.47534996
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 400171634.1071
     },
     {
       "code": "03330",
       "name": "灵宝黄金",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 306229013.5885
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 281065993.531
     },
     {
       "code": "03618",
       "name": "重庆农村商业银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 68581125.5235
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 65520666.853999995
     },
     {
       "code": "03759",
       "name": "康龙化成",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 189920437.111
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 195631207.91799998
     },
     {
       "code": "03808",
       "name": "中国重汽",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 223918471.3935
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 213579007.824
     },
     {
       "code": "03888",
       "name": "金山软件",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 183076300.787
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 141722990.836
     },
     {
       "code": "03896",
       "name": "金山云",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 184283593.75875002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 170108602.51125002
     },
     {
       "code": "03908",
       "name": "中金公司",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 220954359.60559997
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 158622011.5686
     },
     {
       "code": "03931",
       "name": "中创新航",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 80529847.46700001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 89629812.052
     },
     {
       "code": "03933",
       "name": "联邦制药",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 31839764.110000003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 29595461.633250006
     },
     {
       "code": "03988",
       "name": "中国银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 1279971160.6464999
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 1062023323.2742498
     },
     {
       "code": "03993",
       "name": "洛阳钼业",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 316838985.5135001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 314250199.3275
     },
     {
       "code": "03998",
       "name": "波司登",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 180833235.526
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 163369457.92700002
     },
     {
       "code": "06030",
       "name": "中信证券",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 262688203.81950003
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 216050834.8825
     },
     {
       "code": "06060",
       "name": "众安在线",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 54353528.048
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 50921931.68775
     },
     {
       "code": "06088",
       "name": "鸿腾精密",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 75171142.53024998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 55674948.79375
     },
     {
       "code": "06098",
       "name": "碧桂园服务",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 28965937.0015
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 25124654.42975
     },
     {
       "code": "06185",
       "name": "康希诺生物",
       "status": "liquidity_excluded",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 36922789.7575
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 32111746.666499995
     },
     {
       "code": "06186",
       "name": "中国飞鹤",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 116414096.41175
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 66939792.302250005
     },
     {
       "code": "06818",
       "name": "中国光大银行",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 58075796.6645
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 56674593.3215
     },
     {
       "code": "06855",
       "name": "亚盛医药",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 77467479.95300001
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 65964390.331999995
     },
     {
       "code": "06862",
       "name": "海底捞",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 262537939.30499998
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 279048458.38325
     },
     {
       "code": "06886",
       "name": "华泰证券",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 76284928.735
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 70561755.4595
     },
     {
       "code": "09633",
       "name": "农夫山泉",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 262450913.40100002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 222064941.1435
     },
     {
       "code": "09660",
       "name": "地平线机器人",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 542968379.1455
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 494665633.12375003
     },
     {
       "code": "09698",
       "name": "万国数据",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 112507365.271
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 84725898.0545
     },
     {
       "code": "09866",
       "name": "蔚来",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 159391681.96670002
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 131386675.3827
     },
     {
       "code": "09868",
       "name": "小鹏汽车",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 616471079.866
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 541669217.8545
     },
     {
       "code": "09896",
       "name": "名创优品",
       "status": "ok",
-      "last_date": "2026-12-24",
-      "avg_daily_amount_hkd": 108046975.1655
+      "last_date": "2026-12-31",
+      "avg_daily_amount_hkd": 60565635.10150001
     }
   ]
 }
