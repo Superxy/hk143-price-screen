@@ -16,7 +16,7 @@
 00688,中国海外发展,2026-12-31,11.22,fresh,tencent,-14.35,0,0,False,False,True,True
 01288,农业银行,2026-12-31,7.2,fresh,tencent,29.96,0,0,False,False,True,True
 01378,中国宏桥,2026-12-31,16.8,fresh,tencent,-21.79,0,0,False,True,True,True
-00027,银河娱乐,2026-12-31,31.14,fresh,sina,0.45,0,0,False,False,True,True
+00027,银河娱乐,2026-12-31,31.22,fresh,sina,0.71,0,0,False,False,True,True
 02328,中国财险,2026-12-31,17.87,fresh,tencent,28.01,0,0,False,False,True,True
 09633,农夫山泉,2026-12-31,49.42,fresh,tencent,20.48,0,0,False,False,True,True
 02600,中国铝业,2026-12-31,5.94,fresh,tencent,-20.91,0,0,False,True,True,True
@@ -26,13 +26,13 @@
 06862,海底捞,2026-12-31,11.18,fresh,tencent,2.29,0,0,False,False,True,True
 02228,晶泰控股,2026-12-31,6.36,fresh,tencent,-17.62,0,0,False,False,True,True
 02319,蒙牛乳业,2026-12-31,21.96,fresh,tencent,29.94,0,1,False,False,True,True
-00003,香港中华煤气,2026-12-31,7.38,fresh,sina,11.31,0,1,False,False,True,True
+00003,香港中华煤气,2026-12-31,7.405,fresh,sina,11.69,0,0,False,False,True,True
 01658,邮储银行,2026-12-31,5.73,fresh,tencent,20.63,0,0,False,False,True,True
 01177,中国生物制药,2026-12-31,6.245,fresh,tencent,21.03,0,0,False,False,True,True
 03328,交通银行,2026-12-31,9.015,fresh,tencent,30.27,0,0,False,False,True,True
 00998,中信银行,2026-12-31,8.665,fresh,tencent,25.4,0,1,False,False,True,True
 01208,五矿资源,2026-12-31,6.59,fresh,tencent,-6.79,0,0,False,False,True,True
-00012,恒基地产,2026-12-31,28.84,fresh,sina,12.74,0,1,False,False,True,True
+00012,恒基地产,2026-12-31,28.9,fresh,sina,12.98,0,1,False,False,True,True
 09660,地平线机器人,2026-12-31,3.64,fresh,tencent,-17.65,0,0,False,False,True,True
 03993,洛阳钼业,2026-12-31,12.65,fresh,tencent,-14.87,0,0,False,False,True,True
 00241,阿里健康,2026-12-31,2.7,fresh,tencent,-19.4,0,0,False,False,True,True
@@ -137,7 +137,7 @@
 02208,金风科技,2026-12-31,6.62,fresh,tencent,-31.26,0,0,False,True,True,True
 01157,中联重科,2026-12-31,5.72,fresh,tencent,-16.37,0,0,False,False,True,True
 02607,上海医药,2026-12-31,10.9,fresh,tencent,-7.39,0,1,False,False,True,True
-00017,新世界发展,2026-12-31,2.58,fresh,sina,-60.19,3,3,False,False,True,True
+00017,新世界发展,2026-12-31,2.525,fresh,sina,-61.03,3,3,False,False,True,True
 06855,亚盛医药,2026-12-31,31.06,fresh,tencent,-16.91,0,0,False,False,True,True
 00753,中国国航,2026-12-31,3.4,fresh,tencent,-15.42,0,0,False,False,True,True
 02498,速腾聚创,2026-12-31,13.95,fresh,tencent,-36.99,0,0,True,True,True,True
