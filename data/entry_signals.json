@@ -1,8 +1,8 @@
 {
   "meta": {
     "target_session": "2026-12-31",
-    "generated_at_hkt": "2027-01-02 05:49:05 +0800",
-    "source_report_generated_at_hkt": "2027-01-02 05:48:50 +0800",
+    "generated_at_hkt": "2027-01-02 11:30:22 +0800",
+    "source_report_generated_at_hkt": "2027-01-02 11:29:40 +0800",
     "source_fresh_count": 143,
     "source_status": "complete_date_coverage",
     "candidate_count": 33,
@@ -128,6 +128,39 @@
     {
       "rank": 4,
       "bucket": "2025与2026双重低位",
+      "code": "00020",
+      "name": "商汤",
+      "target_session": "2026-12-31",
+      "close": 0.925,
+      "analysis_status": "analyzed",
+      "signals": {
+        "two_b": false,
+        "retest": false,
+        "breakdown": false,
+        "strength": false
+      },
+      "signal_labels": [],
+      "notes": [
+        "今天未触发四类严格结构；仅保持低位观察"
+      ],
+      "reference_low": 0.915,
+      "reference_low_date": "2026-12-30",
+      "low_age_sessions": 1,
+      "today_low_vs_reference_pct": -1.09,
+      "today_close_vs_reference_pct": 1.09,
+      "prior_3_high": 0.99,
+      "target_ohlc": {
+        "open": 0.92,
+        "high": 0.94,
+        "low": 0.905,
+        "close": 0.925
+      },
+      "previous_year_low": true,
+      "current_year_low": true
+    },
+    {
+      "rank": 5,
+      "bucket": "2025与2026双重低位",
       "code": "01928",
       "name": "金沙中国",
       "target_session": "2026-12-31",
@@ -159,7 +192,7 @@
       "current_year_low": true
     },
     {
-      "rank": 5,
+      "rank": 6,
       "bucket": "2025与2026双重低位",
       "code": "00960",
       "name": "龙湖集团",
@@ -192,7 +225,7 @@
       "current_year_low": true
     },
     {
-      "rank": 6,
+      "rank": 7,
       "bucket": "2025与2026双重低位",
       "code": "01833",
       "name": "平安好医生",
@@ -222,39 +255,6 @@
         "high": 4.75,
         "low": 4.615,
         "close": 4.75
-      },
-      "previous_year_low": true,
-      "current_year_low": true
-    },
-    {
-      "rank": 7,
-      "bucket": "2025与2026双重低位",
-      "code": "00020",
-      "name": "商汤",
-      "target_session": "2026-12-31",
-      "close": 0.935,
-      "analysis_status": "analyzed",
-      "signals": {
-        "two_b": false,
-        "retest": false,
-        "breakdown": false,
-        "strength": false
-      },
-      "signal_labels": [],
-      "notes": [
-        "今天未触发四类严格结构；仅保持低位观察"
-      ],
-      "reference_low": 0.915,
-      "reference_low_date": "2026-12-30",
-      "low_age_sessions": 1,
-      "today_low_vs_reference_pct": -1.09,
-      "today_close_vs_reference_pct": 2.19,
-      "prior_3_high": 0.99,
-      "target_ohlc": {
-        "open": 0.92,
-        "high": 0.94,
-        "low": 0.905,
-        "close": 0.935
       },
       "previous_year_low": true,
       "current_year_low": true

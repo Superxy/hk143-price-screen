@@ -1,7 +1,7 @@
 {
   "meta": {
     "target_session": "2026-12-31",
-    "generated_at_hkt": "2027-01-02 05:49:06 +0800",
+    "generated_at_hkt": "2027-01-02 11:30:22 +0800",
     "source_fresh_count": 143,
     "source_total": 143,
     "source_candidate_count": 33,
@@ -24,7 +24,7 @@
   },
   "assessments": [
     {
-      "rank": 6,
+      "rank": 7,
       "bucket": "2025与2026双重低位",
       "code": "01833",
       "name": "平安好医生",
